@@ -1,0 +1,32 @@
+{
+  "name": "shell-react",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3000",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "type-check": "tsc --noEmit",
+    "lint": "eslint src --ext .ts,.tsx"
+  },
+  "dependencies": {
+    "@streamhub/api": "workspace:*",
+    "@streamhub/store": "workspace:*",
+    "@streamhub/types": "workspace:*",
+    "@streamhub/ui-react": "workspace:*",
+    "@streamhub/ui-tokens": "workspace:*",
+    "@nanostores/react": "^0.7.0",
+    "nanostores": "^0.10.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "react-router-dom": "^6.23.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "typescript": "^5.4.0",
+    "vite": "^5.3.0"
+  }
+}

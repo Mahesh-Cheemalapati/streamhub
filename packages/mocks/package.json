@@ -1,0 +1,11 @@
+{
+  "name": "@streamhub/mocks",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "start": "json-server --watch db.json --routes routes.json --port 4000 --host 0.0.0.0"
+  },
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  }
+}

@@ -1,0 +1,485 @@
+{
+  "profiles": [
+    {
+      "id": 1,
+      "name": "Mahesh",
+      "avatar": "blue",
+      "ageGroup": "adult"
+    },
+    {
+      "id": 2,
+      "name": "Guest",
+      "avatar": "green",
+      "ageGroup": "adult"
+    }
+  ],
+  "titles": [
+    {
+      "id": 101,
+      "slug": "shadow-protocol",
+      "title": "Shadow Protocol",
+      "type": "movie",
+      "genres": [
+        "Thriller",
+        "Sci-Fi"
+      ],
+      "tags": [
+        "dark",
+        "futuristic",
+        "suspenseful"
+      ],
+      "mood": "intense",
+      "pace": "fast",
+      "year": 2024,
+      "durationMinutes": 118,
+      "rating": "PG-13",
+      "popularity": 88,
+      "criticsScore": 81,
+      "thumbnail": "/images/101.jpg",
+      "heroImage": "/images/101-hero.jpg",
+      "synopsis": "A systems analyst uncovers a hidden protocol that predicts political collapse.",
+      "language": "English"
+    },
+    {
+      "id": 102,
+      "slug": "neon-skies",
+      "title": "Neon Skies",
+      "type": "series",
+      "genres": [
+        "Sci-Fi",
+        "Drama"
+      ],
+      "tags": [
+        "space",
+        "slow-burn",
+        "emotional"
+      ],
+      "mood": "reflective",
+      "pace": "medium",
+      "year": 2023,
+      "durationMinutes": 52,
+      "rating": "TV-14",
+      "popularity": 91,
+      "criticsScore": 86,
+      "thumbnail": "/images/102.jpg",
+      "heroImage": "/images/102-hero.jpg",
+      "synopsis": "A stranded interstellar crew must decide whether returning home is worth the cost.",
+      "language": "English"
+    },
+    {
+      "id": 103,
+      "slug": "the-last-signal",
+      "title": "The Last Signal",
+      "type": "movie",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "tags": [
+        "quiet",
+        "atmospheric",
+        "investigation"
+      ],
+      "mood": "melancholic",
+      "pace": "slow",
+      "year": 2022,
+      "durationMinutes": 110,
+      "rating": "PG-13",
+      "popularity": 72,
+      "criticsScore": 84,
+      "thumbnail": "/images/103.jpg",
+      "heroImage": "/images/103-hero.jpg",
+      "synopsis": "A radio operator intercepts a signal tied to an unsolved disappearance.",
+      "language": "English"
+    },
+    {
+      "id": 104,
+      "slug": "code-red",
+      "title": "Code Red",
+      "type": "movie",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "tags": [
+        "cyberattack",
+        "high-stakes",
+        "fast"
+      ],
+      "mood": "intense",
+      "pace": "fast",
+      "year": 2024,
+      "durationMinutes": 125,
+      "rating": "R",
+      "popularity": 85,
+      "criticsScore": 75,
+      "thumbnail": "/images/104.jpg",
+      "heroImage": "/images/104-hero.jpg",
+      "synopsis": "A former security engineer races to stop a coordinated attack on critical infrastructure.",
+      "language": "English"
+    },
+    {
+      "id": 105,
+      "slug": "parallel-minds",
+      "title": "Parallel Minds",
+      "type": "series",
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "tags": [
+        "parallel-worlds",
+        "mind-bending",
+        "mystery"
+      ],
+      "mood": "tense",
+      "pace": "medium",
+      "year": 2021,
+      "durationMinutes": 48,
+      "rating": "TV-14",
+      "popularity": 87,
+      "criticsScore": 89,
+      "thumbnail": "/images/105.jpg",
+      "heroImage": "/images/105-hero.jpg",
+      "synopsis": "A neuroscientist discovers a way to observe alternate versions of reality.",
+      "language": "English"
+    },
+    {
+      "id": 106,
+      "slug": "silent-echo",
+      "title": "Silent Echo",
+      "type": "movie",
+      "genres": [
+        "Mystery",
+        "Drama"
+      ],
+      "tags": [
+        "grief",
+        "memory",
+        "slow-burn"
+      ],
+      "mood": "somber",
+      "pace": "slow",
+      "year": 2020,
+      "durationMinutes": 102,
+      "rating": "PG-13",
+      "popularity": 66,
+      "criticsScore": 79,
+      "thumbnail": "/images/106.jpg",
+      "heroImage": "/images/106-hero.jpg",
+      "synopsis": "A composer returns home and begins hearing sounds tied to a buried family secret.",
+      "language": "English"
+    },
+    {
+      "id": 107,
+      "slug": "velocity-run",
+      "title": "Velocity Run",
+      "type": "movie",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "tags": [
+        "chase",
+        "adrenaline",
+        "future-tech"
+      ],
+      "mood": "exciting",
+      "pace": "fast",
+      "year": 2023,
+      "durationMinutes": 115,
+      "rating": "PG-13",
+      "popularity": 83,
+      "criticsScore": 74,
+      "thumbnail": "/images/107.jpg",
+      "heroImage": "/images/107-hero.jpg",
+      "synopsis": "A courier discovers the package she carries can rewrite a city's power grid.",
+      "language": "English"
+    },
+    {
+      "id": 108,
+      "slug": "fragments-of-time",
+      "title": "Fragments of Time",
+      "type": "series",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "tags": [
+        "memory",
+        "family",
+        "time"
+      ],
+      "mood": "emotional",
+      "pace": "medium",
+      "year": 2022,
+      "durationMinutes": 55,
+      "rating": "TV-14",
+      "popularity": 77,
+      "criticsScore": 88,
+      "thumbnail": "/images/108.jpg",
+      "heroImage": "/images/108-hero.jpg",
+      "synopsis": "A family gains access to memories from future versions of themselves.",
+      "language": "English"
+    },
+    {
+      "id": 109,
+      "slug": "dark-orbit",
+      "title": "Dark Orbit",
+      "type": "movie",
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "tags": [
+        "space",
+        "suspense",
+        "survival"
+      ],
+      "mood": "tense",
+      "pace": "medium",
+      "year": 2024,
+      "durationMinutes": 135,
+      "rating": "PG-13",
+      "popularity": 90,
+      "criticsScore": 83,
+      "thumbnail": "/images/109.jpg",
+      "heroImage": "/images/109-hero.jpg",
+      "synopsis": "A rescue crew enters a silent station orbiting a dead moon.",
+      "language": "English"
+    },
+    {
+      "id": 110,
+      "slug": "edge-of-silence",
+      "title": "Edge of Silence",
+      "type": "movie",
+      "genres": [
+        "Thriller",
+        "Mystery"
+      ],
+      "tags": [
+        "surveillance",
+        "paranoia",
+        "city"
+      ],
+      "mood": "tense",
+      "pace": "fast",
+      "year": 2023,
+      "durationMinutes": 108,
+      "rating": "R",
+      "popularity": 79,
+      "criticsScore": 78,
+      "thumbnail": "/images/110.jpg",
+      "heroImage": "/images/110-hero.jpg",
+      "synopsis": "A transit analyst suspects the city's cameras are being used to frame innocent people.",
+      "language": "English"
+    }
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "key": "trending-now",
+      "title": "Trending Now",
+      "titleIds": [
+        101,
+        102,
+        104,
+        105,
+        109
+      ]
+    },
+    {
+      "id": 2,
+      "key": "continue-watching",
+      "title": "Continue Watching",
+      "titleIds": [
+        105,
+        106
+      ]
+    },
+    {
+      "id": 3,
+      "key": "top-picks",
+      "title": "Top Picks for You",
+      "titleIds": [
+        101,
+        108,
+        109,
+        110
+      ]
+    },
+    {
+      "id": 4,
+      "key": "action-thrillers",
+      "title": "Action Thrillers",
+      "titleIds": [
+        104,
+        107,
+        110
+      ]
+    },
+    {
+      "id": 5,
+      "key": "cerebral-sci-fi",
+      "title": "Cerebral Sci-Fi",
+      "titleIds": [
+        102,
+        105,
+        108,
+        109
+      ]
+    }
+  ],
+  "watchHistory": [
+    {
+      "id": 1,
+      "profileId": 1,
+      "titleId": 105,
+      "watchedMinutes": 44,
+      "completionPercent": 92,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2026-03-21T20:30:00Z"
+    },
+    {
+      "id": 2,
+      "profileId": 1,
+      "titleId": 106,
+      "watchedMinutes": 26,
+      "completionPercent": 25,
+      "completed": false,
+      "liked": false,
+      "lastWatchedAt": "2026-03-20T22:10:00Z"
+    },
+    {
+      "id": 3,
+      "profileId": 1,
+      "titleId": 102,
+      "watchedMinutes": 52,
+      "completionPercent": 100,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2026-03-18T21:00:00Z"
+    },
+    {
+      "id": 4,
+      "profileId": 2,
+      "titleId": 104,
+      "watchedMinutes": 60,
+      "completionPercent": 48,
+      "completed": false,
+      "liked": true,
+      "lastWatchedAt": "2026-03-22T19:45:00Z"
+    },
+    {
+      "profileId": 1,
+      "titleId": 109,
+      "watchedMinutes": 0,
+      "completionPercent": 0,
+      "completed": false,
+      "liked": false,
+      "lastWatchedAt": "2026-03-25T04:30:29.723Z",
+      "id": 5
+    }
+  ],
+  "watchlist": [
+    {
+      "id": 1,
+      "profileId": 1,
+      "titleId": 101,
+      "addedAt": "2026-03-19T18:00:00Z"
+    },
+    {
+      "id": 2,
+      "profileId": 1,
+      "titleId": 109,
+      "addedAt": "2026-03-20T18:45:00Z"
+    },
+    {
+      "id": 3,
+      "profileId": 2,
+      "titleId": 107,
+      "addedAt": "2026-03-22T17:15:00Z"
+    }
+  ],
+  "preferences": [
+    {
+      "id": 1,
+      "profileId": 1,
+      "preferredGenres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "preferredMoods": [
+        "tense",
+        "intense"
+      ],
+      "preferredPace": [
+        "medium",
+        "fast"
+      ],
+      "dislikedGenres": [
+        "Romance"
+      ]
+    },
+    {
+      "id": 2,
+      "profileId": 2,
+      "preferredGenres": [
+        "Action",
+        "Thriller"
+      ],
+      "preferredMoods": [
+        "exciting"
+      ],
+      "preferredPace": [
+        "fast"
+      ],
+      "dislikedGenres": []
+    }
+  ],
+  "recommendationSeeds": [
+    {
+      "id": 1,
+      "profileId": 1,
+      "context": "home",
+      "seedTitleIds": [
+        102,
+        105
+      ],
+      "candidateTitleIds": [
+        101,
+        109,
+        108,
+        104,
+        110
+      ]
+    },
+    {
+      "id": 2,
+      "profileId": 1,
+      "context": "player",
+      "seedTitleIds": [
+        105
+      ],
+      "candidateTitleIds": [
+        102,
+        109,
+        108
+      ]
+    },
+    {
+      "id": 3,
+      "profileId": 2,
+      "context": "home",
+      "seedTitleIds": [
+        104
+      ],
+      "candidateTitleIds": [
+        107,
+        110,
+        101
+      ]
+    }
+  ]
+}

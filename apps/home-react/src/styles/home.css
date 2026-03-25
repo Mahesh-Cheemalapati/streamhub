@@ -1,0 +1,166 @@
+/* home-react styles */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-bg-base);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+}
+
+/* -------------------------------------------------------------------------
+   Home View
+   ------------------------------------------------------------------------- */
+.home-view {
+  min-height: 100vh;
+}
+
+.home-view--loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-view__rows {
+  padding: var(--space-6) var(--space-6) var(--space-12);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+/* -------------------------------------------------------------------------
+   Hero Banner
+   ------------------------------------------------------------------------- */
+.hero-banner {
+  position: relative;
+  min-height: 520px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.hero-banner__backdrop {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+}
+
+.hero-banner__gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(20, 20, 20, 0.1) 0%,
+    rgba(20, 20, 20, 0.5) 50%,
+    rgba(20, 20, 20, 0.95) 100%
+  );
+}
+
+.hero-banner__content {
+  position: relative;
+  z-index: 1;
+  padding: var(--space-10) var(--space-12);
+  max-width: 600px;
+}
+
+.hero-banner__badges {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.hero-banner__year {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+.hero-banner__title {
+  font-size: var(--text-5xl);
+  font-weight: var(--font-bold);
+  color: var(--color-text-primary);
+  line-height: var(--leading-tight);
+  margin-bottom: var(--space-4);
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.hero-banner__synopsis {
+  font-size: var(--text-base);
+  color: var(--color-text-secondary);
+  line-height: var(--leading-relaxed);
+  margin-bottom: var(--space-4);
+  max-width: 480px;
+}
+
+.hero-banner__genres {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-5);
+}
+
+.hero-banner__genre-chip {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-full);
+  padding: var(--space-0-5) var(--space-2);
+}
+
+.hero-banner__actions {
+  display: flex;
+  gap: var(--space-3);
+}
+
+/* -------------------------------------------------------------------------
+   Content Row
+   ------------------------------------------------------------------------- */
+.content-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.content-row__scroll {
+  display: flex;
+  gap: var(--space-3);
+  overflow-x: auto;
+  padding-bottom: var(--space-2);
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border-strong) transparent;
+}
+
+.content-row__scroll::-webkit-scrollbar {
+  height: 4px;
+}
+
+.content-row__scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.content-row__scroll::-webkit-scrollbar-thumb {
+  background-color: var(--color-border-strong);
+  border-radius: var(--radius-full);
+}
+
+.content-row__item {
+  flex-shrink: 0;
+}
+
+/* -------------------------------------------------------------------------
+   Recommendation Row
+   ------------------------------------------------------------------------- */
+.recommendation-row__reason {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  margin-top: calc(-1 * var(--space-2));
+  font-style: italic;
+}

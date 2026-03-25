@@ -1,0 +1,20 @@
+<div class="browse-grid" role="list">
+  @for (title of titles; track title.id) {
+    <div role="listitem">
+      <media-card
+        [attr.title-id]="title.id"
+        [attr.card-title]="title.title"
+        [attr.thumbnail]="title.thumbnail"
+        [attr.type]="title.type"
+        [attr.year]="title.year"
+        [attr.rating]="title.rating"
+        [attr.in-watchlist]="watchlistIds.has(title.id)"
+        (cardClick)="onCardClick($event)"
+        (watchlistToggle)="onWatchlistToggle($event)"
+      ></media-card>
+    </div>
+  }
+  @empty {
+    <p class="browse-grid__empty">No titles match your filters.</p>
+  }
+</div>

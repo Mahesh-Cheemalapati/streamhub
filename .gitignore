@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+out/
+.output/
+.nuxt/
+.svelte-kit/
+
+# Turborepo
+.turbo/
+
+# TypeScript
+*.tsbuildinfo
+*.d.ts.map
+
+# Angular
+.angular/
+
+# Stencil
+.stencil/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Environment
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# IDE & local tooling
+.vscode/
+.claude/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Cache
+.cache/
+.parcel-cache/

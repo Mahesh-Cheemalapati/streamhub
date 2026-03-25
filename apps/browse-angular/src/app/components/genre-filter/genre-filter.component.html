@@ -1,0 +1,18 @@
+<div class="genre-filter" role="group" aria-label="Filter by genre">
+  <button
+    class="genre-filter__btn"
+    [class.is-active]="selectedGenre === ''"
+    (click)="selectGenre('')"
+  >
+    All
+  </button>
+  @for (genre of genres; track genre) {
+    <button
+      class="genre-filter__btn"
+      [class.is-active]="selectedGenre === genre"
+      (click)="selectGenre(genre)"
+    >
+      {{ genre }}
+    </button>
+  }
+</div>

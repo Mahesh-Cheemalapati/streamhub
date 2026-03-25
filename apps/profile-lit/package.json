@@ -1,0 +1,27 @@
+{
+  "name": "@streamhub/profile-lit",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3005",
+    "build": "tsc && vite build",
+    "preview": "vite preview --port 3005",
+    "lint": "eslint src --ext .ts",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@streamhub/api": "workspace:*",
+    "@streamhub/store": "workspace:*",
+    "@streamhub/types": "workspace:*",
+    "@streamhub/ui-stencil": "workspace:*",
+    "@streamhub/ui-tokens": "workspace:*",
+    "lit": "^3.1.0",
+    "nanostores": "^0.10.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.11"
+  }
+}

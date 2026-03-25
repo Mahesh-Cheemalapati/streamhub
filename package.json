@@ -1,0 +1,30 @@
+{
+  "name": "streamhub",
+  "version": "0.0.1",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "dev:shell": "turbo run dev --filter=shell-react --filter=home-react --filter=@streamhub/mocks",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "type-check": "turbo run type-check",
+    "clean": "turbo run clean",
+    "mock": "pnpm --filter @streamhub/mocks run start"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0",
+    "typescript": "^5.4.0",
+    "eslint": "^9.26.0",
+    "@eslint/js": "^9.26.0",
+    "typescript-eslint": "^8.32.0",
+    "eslint-plugin-react": "^7.37.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "prettier": "^3.2.0"
+  }
+}

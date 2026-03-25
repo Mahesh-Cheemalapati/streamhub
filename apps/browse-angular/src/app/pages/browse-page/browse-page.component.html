@@ -1,0 +1,47 @@
+<div class="browse-page">
+  <header class="browse-page__header">
+    <h1 class="browse-page__title">Browse</h1>
+
+    <div class="browse-page__filters">
+      <input
+        class="browse-page__search"
+        type="search"
+        placeholder="Search titles..."
+        [ngModel]="searchQuery"
+        (ngModelChange)="onQueryChange($event)"
+        aria-label="Search titles"
+      />
+
+      <app-genre-filter
+        [genres]="genres"
+        [selectedGenre]="selectedGenre"
+        (genreChange)="onGenreChange($event)"
+      />
+
+      <select
+        class="browse-page__type-select"
+        [ngModel]="selectedType"
+        (ngModelChange)="onTypeChange($event)"
+        aria-label="Filter by type"
+      >
+        <option value="">All Types</option>
+        <option value="movie">Movies</option>
+        <option value="series">Series</option>
+      </select>
+    </div>
+  </header>
+
+  @if (isLoading) {
+    <div class="browse-page__loading">
+      <loading-skeleton variant="card" [attr.count]="12"></loading-skeleton>
+    </div>
+  } @else {
+    <p class="browse-page__count">{{ filteredTitles.length }} titles</p>
+    <app-browse-grid
+      [titles]="filteredTitles"
+      [watchlistIds]="watchlistIds"
+      (titleClick)="onTitleClick($event)"
+      (watchlistToggle)="onWatchlistToggle($event)"
+    />
+  }
+</div>

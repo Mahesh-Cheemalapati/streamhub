@@ -1,0 +1,15 @@
+{
+  "name": "@streamhub/ui-tokens",
+  "version": "0.0.1",
+  "private": true,
+  "exports": {
+    ".": "./src/index.css",
+    "./src/index.css": "./src/index.css",
+    "./theme": "./src/theme.css",
+    "./colors": "./src/colors.css",
+    "./spacing": "./src/spacing.css",
+    "./typography": "./src/typography.css",
+    "./radius": "./src/radius.css",
+    "./shadows": "./src/shadows.css"
+  }
+}

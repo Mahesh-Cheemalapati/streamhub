@@ -1,0 +1,8 @@
+{
+  "/api/*": "/$1",
+  "/api/titles/:slug": "/titles?slug=:slug",
+  "/api/profiles/:id/preferences": "/preferences?profileId=:id",
+  "/api/profiles/:id/watchlist": "/watchlist?profileId=:id",
+  "/api/profiles/:id/watch-history": "/watchHistory?profileId=:id",
+  "/api/profiles/:id/recommendation-seeds": "/recommendationSeeds?profileId=:id"
+}
