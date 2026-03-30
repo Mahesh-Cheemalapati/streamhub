@@ -11,6 +11,18 @@
       "name": "Guest",
       "avatar": "green",
       "ageGroup": "adult"
+    },
+    {
+      "id": 3,
+      "name": "Family",
+      "avatar": "orange",
+      "ageGroup": "family"
+    },
+    {
+      "id": 4,
+      "name": "Weekend",
+      "avatar": "purple",
+      "ageGroup": "adult"
     }
   ],
   "titles": [
@@ -26,18 +38,22 @@
       "tags": [
         "dark",
         "futuristic",
-        "suspenseful"
+        "suspenseful",
+        "conspiracy"
       ],
       "mood": "intense",
       "pace": "fast",
       "year": 2024,
       "durationMinutes": 118,
       "rating": "PG-13",
+      "matchScore": 91,
+      "isTrending": true,
+      "isNewRelease": true,
       "popularity": 88,
       "criticsScore": 81,
-      "thumbnail": "/images/101.jpg",
-      "heroImage": "/images/101-hero.jpg",
-      "synopsis": "A systems analyst uncovers a hidden protocol that predicts political collapse.",
+      "thumbnail": "/titles/101-poster.jpg",
+      "heroImage": "/titles/101-hero.jpg",
+      "synopsis": "Shadow Protocol is a fictional movie about dark, futuristic told through a intense lens.",
       "language": "English"
     },
     {
@@ -52,19 +68,25 @@
       "tags": [
         "space",
         "slow-burn",
-        "emotional"
+        "emotional",
+        "crew-dynamics"
       ],
       "mood": "reflective",
       "pace": "medium",
       "year": 2023,
       "durationMinutes": 52,
       "rating": "TV-14",
+      "matchScore": 74,
+      "isTrending": true,
+      "isNewRelease": false,
       "popularity": 91,
       "criticsScore": 86,
-      "thumbnail": "/images/102.jpg",
-      "heroImage": "/images/102-hero.jpg",
-      "synopsis": "A stranded interstellar crew must decide whether returning home is worth the cost.",
-      "language": "English"
+      "thumbnail": "/titles/102-poster.jpg",
+      "heroImage": "/titles/102-hero.jpg",
+      "synopsis": "Neon Skies is a fictional series about space, slow-burn told through a reflective lens.",
+      "language": "English",
+      "seasonCount": 1,
+      "episodeCount": 8
     },
     {
       "id": 103,
@@ -78,18 +100,22 @@
       "tags": [
         "quiet",
         "atmospheric",
-        "investigation"
+        "investigation",
+        "loss"
       ],
       "mood": "melancholic",
       "pace": "slow",
       "year": 2022,
       "durationMinutes": 110,
       "rating": "PG-13",
+      "matchScore": 78,
+      "isTrending": false,
+      "isNewRelease": false,
       "popularity": 72,
       "criticsScore": 84,
-      "thumbnail": "/images/103.jpg",
-      "heroImage": "/images/103-hero.jpg",
-      "synopsis": "A radio operator intercepts a signal tied to an unsolved disappearance.",
+      "thumbnail": "/titles/103-poster.jpg",
+      "heroImage": "/titles/103-hero.jpg",
+      "synopsis": "The Last Signal is a fictional movie about quiet, atmospheric told through a melancholic lens.",
       "language": "English"
     },
     {
@@ -104,18 +130,22 @@
       "tags": [
         "cyberattack",
         "high-stakes",
-        "fast"
+        "fast",
+        "infrastructure"
       ],
       "mood": "intense",
       "pace": "fast",
       "year": 2024,
       "durationMinutes": 125,
       "rating": "R",
+      "matchScore": 78,
+      "isTrending": true,
+      "isNewRelease": true,
       "popularity": 85,
       "criticsScore": 75,
-      "thumbnail": "/images/104.jpg",
-      "heroImage": "/images/104-hero.jpg",
-      "synopsis": "A former security engineer races to stop a coordinated attack on critical infrastructure.",
+      "thumbnail": "/titles/104-poster.jpg",
+      "heroImage": "/titles/104-hero.jpg",
+      "synopsis": "Code Red is a fictional movie about cyberattack, high-stakes told through a intense lens.",
       "language": "English"
     },
     {
@@ -130,19 +160,25 @@
       "tags": [
         "parallel-worlds",
         "mind-bending",
-        "mystery"
+        "mystery",
+        "identity"
       ],
       "mood": "tense",
       "pace": "medium",
       "year": 2021,
       "durationMinutes": 48,
       "rating": "TV-14",
+      "matchScore": 75,
+      "isTrending": true,
+      "isNewRelease": false,
       "popularity": 87,
       "criticsScore": 89,
-      "thumbnail": "/images/105.jpg",
-      "heroImage": "/images/105-hero.jpg",
-      "synopsis": "A neuroscientist discovers a way to observe alternate versions of reality.",
-      "language": "English"
+      "thumbnail": "/titles/105-poster.jpg",
+      "heroImage": "/titles/105-hero.jpg",
+      "synopsis": "Parallel Minds is a fictional series about parallel-worlds, mind-bending told through a tense lens.",
+      "language": "English",
+      "seasonCount": 1,
+      "episodeCount": 10
     },
     {
       "id": 106,
@@ -156,18 +192,22 @@
       "tags": [
         "grief",
         "memory",
-        "slow-burn"
+        "slow-burn",
+        "family-secret"
       ],
       "mood": "somber",
       "pace": "slow",
       "year": 2020,
       "durationMinutes": 102,
       "rating": "PG-13",
+      "matchScore": 73,
+      "isTrending": false,
+      "isNewRelease": false,
       "popularity": 66,
       "criticsScore": 79,
-      "thumbnail": "/images/106.jpg",
-      "heroImage": "/images/106-hero.jpg",
-      "synopsis": "A composer returns home and begins hearing sounds tied to a buried family secret.",
+      "thumbnail": "/titles/106-poster.jpg",
+      "heroImage": "/titles/106-hero.jpg",
+      "synopsis": "Silent Echo is a fictional movie about grief, memory told through a somber lens.",
       "language": "English"
     },
     {
@@ -182,18 +222,22 @@
       "tags": [
         "chase",
         "adrenaline",
-        "future-tech"
+        "future-tech",
+        "urban"
       ],
       "mood": "exciting",
       "pace": "fast",
       "year": 2023,
       "durationMinutes": 115,
       "rating": "PG-13",
+      "matchScore": 89,
+      "isTrending": false,
+      "isNewRelease": false,
       "popularity": 83,
       "criticsScore": 74,
-      "thumbnail": "/images/107.jpg",
-      "heroImage": "/images/107-hero.jpg",
-      "synopsis": "A courier discovers the package she carries can rewrite a city's power grid.",
+      "thumbnail": "/titles/107-poster.jpg",
+      "heroImage": "/titles/107-hero.jpg",
+      "synopsis": "Velocity Run is a fictional movie about chase, adrenaline told through a exciting lens.",
       "language": "English"
     },
     {
@@ -208,19 +252,25 @@
       "tags": [
         "memory",
         "family",
-        "time"
+        "time",
+        "consequence"
       ],
       "mood": "emotional",
       "pace": "medium",
       "year": 2022,
       "durationMinutes": 55,
       "rating": "TV-14",
+      "matchScore": 84,
+      "isTrending": false,
+      "isNewRelease": false,
       "popularity": 77,
       "criticsScore": 88,
-      "thumbnail": "/images/108.jpg",
-      "heroImage": "/images/108-hero.jpg",
-      "synopsis": "A family gains access to memories from future versions of themselves.",
-      "language": "English"
+      "thumbnail": "/titles/108-poster.jpg",
+      "heroImage": "/titles/108-hero.jpg",
+      "synopsis": "Fragments of Time is a fictional series about memory, family told through a emotional lens.",
+      "language": "English",
+      "seasonCount": 1,
+      "episodeCount": 6
     },
     {
       "id": 109,
@@ -234,18 +284,22 @@
       "tags": [
         "space",
         "suspense",
-        "survival"
+        "survival",
+        "isolation"
       ],
       "mood": "tense",
       "pace": "medium",
       "year": 2024,
       "durationMinutes": 135,
       "rating": "PG-13",
+      "matchScore": 73,
+      "isTrending": true,
+      "isNewRelease": true,
       "popularity": 90,
       "criticsScore": 83,
-      "thumbnail": "/images/109.jpg",
-      "heroImage": "/images/109-hero.jpg",
-      "synopsis": "A rescue crew enters a silent station orbiting a dead moon.",
+      "thumbnail": "/titles/109-poster.jpg",
+      "heroImage": "/titles/109-hero.jpg",
+      "synopsis": "Dark Orbit is a fictional movie about space, suspense told through a tense lens.",
       "language": "English"
     },
     {
@@ -260,18 +314,1259 @@
       "tags": [
         "surveillance",
         "paranoia",
-        "city"
+        "city",
+        "frame-up"
       ],
       "mood": "tense",
       "pace": "fast",
       "year": 2023,
       "durationMinutes": 108,
       "rating": "R",
+      "matchScore": 77,
+      "isTrending": false,
+      "isNewRelease": false,
       "popularity": 79,
       "criticsScore": 78,
-      "thumbnail": "/images/110.jpg",
-      "heroImage": "/images/110-hero.jpg",
-      "synopsis": "A transit analyst suspects the city's cameras are being used to frame innocent people.",
+      "thumbnail": "/titles/110-poster.jpg",
+      "heroImage": "/titles/110-hero.jpg",
+      "synopsis": "Edge of Silence is a fictional movie about surveillance, paranoia told through a tense lens.",
+      "language": "English"
+    },
+    {
+      "id": 111,
+      "slug": "glass-harbor",
+      "title": "Glass Harbor",
+      "type": "series",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "tags": [
+        "coastal",
+        "corruption",
+        "family",
+        "investigation"
+      ],
+      "mood": "brooding",
+      "pace": "medium",
+      "year": 2022,
+      "durationMinutes": 50,
+      "rating": "TV-MA",
+      "matchScore": 78,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 76,
+      "criticsScore": 82,
+      "thumbnail": "/titles/111-poster.jpg",
+      "heroImage": "/titles/111-hero.jpg",
+      "synopsis": "Glass Harbor is a fictional series about coastal, corruption told through a brooding lens.",
+      "language": "English",
+      "seasonCount": 5,
+      "episodeCount": 50
+    },
+    {
+      "id": 112,
+      "slug": "zero-meridian",
+      "title": "Zero Meridian",
+      "type": "movie",
+      "genres": [
+        "Sci-Fi",
+        "Adventure"
+      ],
+      "tags": [
+        "expedition",
+        "planet",
+        "exploration",
+        "danger"
+      ],
+      "mood": "awe",
+      "pace": "medium",
+      "year": 2024,
+      "durationMinutes": 129,
+      "rating": "PG-13",
+      "matchScore": 71,
+      "isTrending": true,
+      "isNewRelease": true,
+      "popularity": 84,
+      "criticsScore": 80,
+      "thumbnail": "/titles/112-poster.jpg",
+      "heroImage": "/titles/112-hero.jpg",
+      "synopsis": "Zero Meridian is a fictional movie about expedition, planet told through a awe lens.",
+      "language": "English"
+    },
+    {
+      "id": 113,
+      "slug": "night-dispatch",
+      "title": "Night Dispatch",
+      "type": "series",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "tags": [
+        "police",
+        "night-shift",
+        "city",
+        "cases"
+      ],
+      "mood": "tense",
+      "pace": "fast",
+      "year": 2021,
+      "durationMinutes": 46,
+      "rating": "TV-MA",
+      "matchScore": 93,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 78,
+      "criticsScore": 77,
+      "thumbnail": "/titles/113-poster.jpg",
+      "heroImage": "/titles/113-hero.jpg",
+      "synopsis": "Night Dispatch is a fictional series about police, night-shift told through a tense lens.",
+      "language": "English",
+      "seasonCount": 5,
+      "episodeCount": 45
+    },
+    {
+      "id": 114,
+      "slug": "the-hollow-map",
+      "title": "The Hollow Map",
+      "type": "movie",
+      "genres": [
+        "Adventure",
+        "Mystery"
+      ],
+      "tags": [
+        "artifact",
+        "map",
+        "island",
+        "secrets"
+      ],
+      "mood": "curious",
+      "pace": "medium",
+      "year": 2020,
+      "durationMinutes": 112,
+      "rating": "PG-13",
+      "matchScore": 78,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 73,
+      "criticsScore": 76,
+      "thumbnail": "/titles/114-poster.jpg",
+      "heroImage": "/titles/114-hero.jpg",
+      "synopsis": "The Hollow Map is a fictional movie about artifact, map told through a curious lens.",
+      "language": "English"
+    },
+    {
+      "id": 115,
+      "slug": "signal-divide",
+      "title": "Signal Divide",
+      "type": "series",
+      "genres": [
+        "Sci-Fi",
+        "Psychological"
+      ],
+      "tags": [
+        "simulation",
+        "memory",
+        "technology",
+        "paranoia"
+      ],
+      "mood": "uneasy",
+      "pace": "slow",
+      "year": 2024,
+      "durationMinutes": 49,
+      "rating": "TV-14",
+      "matchScore": 85,
+      "isTrending": true,
+      "isNewRelease": true,
+      "popularity": 86,
+      "criticsScore": 87,
+      "thumbnail": "/titles/115-poster.jpg",
+      "heroImage": "/titles/115-hero.jpg",
+      "synopsis": "Signal Divide is a fictional series about simulation, memory told through a uneasy lens.",
+      "language": "English",
+      "seasonCount": 5,
+      "episodeCount": 40
+    },
+    {
+      "id": 116,
+      "slug": "burnline",
+      "title": "Burnline",
+      "type": "movie",
+      "genres": [
+        "Action",
+        "Crime"
+      ],
+      "tags": [
+        "heist",
+        "fire",
+        "crew",
+        "betrayal"
+      ],
+      "mood": "adrenaline",
+      "pace": "fast",
+      "year": 2023,
+      "durationMinutes": 117,
+      "rating": "R",
+      "matchScore": 96,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 81,
+      "criticsScore": 73,
+      "thumbnail": "/titles/116-poster.jpg",
+      "heroImage": "/titles/116-hero.jpg",
+      "synopsis": "Burnline is a fictional movie about heist, fire told through a adrenaline lens.",
+      "language": "English"
+    },
+    {
+      "id": 117,
+      "slug": "midnight-archive",
+      "title": "Midnight Archive",
+      "type": "series",
+      "genres": [
+        "Mystery",
+        "Psychological"
+      ],
+      "tags": [
+        "archive",
+        "occult",
+        "clues",
+        "library"
+      ],
+      "mood": "eerie",
+      "pace": "slow",
+      "year": 2022,
+      "durationMinutes": 53,
+      "rating": "TV-14",
+      "matchScore": 98,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 75,
+      "criticsScore": 85,
+      "thumbnail": "/titles/117-poster.jpg",
+      "heroImage": "/titles/117-hero.jpg",
+      "synopsis": "Midnight Archive is a fictional series about archive, occult told through a eerie lens.",
+      "language": "English",
+      "seasonCount": 1,
+      "episodeCount": 7
+    },
+    {
+      "id": 118,
+      "slug": "red-current",
+      "title": "Red Current",
+      "type": "movie",
+      "genres": [
+        "Thriller",
+        "Crime"
+      ],
+      "tags": [
+        "river",
+        "smuggling",
+        "pursuit",
+        "storm"
+      ],
+      "mood": "urgent",
+      "pace": "fast",
+      "year": 2021,
+      "durationMinutes": 106,
+      "rating": "R",
+      "matchScore": 93,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 74,
+      "criticsScore": 71,
+      "thumbnail": "/titles/118-poster.jpg",
+      "heroImage": "/titles/118-hero.jpg",
+      "synopsis": "Red Current is a fictional movie about river, smuggling told through a urgent lens.",
+      "language": "English"
+    },
+    {
+      "id": 119,
+      "slug": "atlas-bloom",
+      "title": "Atlas Bloom",
+      "type": "series",
+      "genres": [
+        "Drama",
+        "Adventure"
+      ],
+      "tags": [
+        "journey",
+        "hope",
+        "landscapes",
+        "survival"
+      ],
+      "mood": "uplifting",
+      "pace": "medium",
+      "year": 2023,
+      "durationMinutes": 57,
+      "rating": "TV-14",
+      "matchScore": 84,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 80,
+      "criticsScore": 83,
+      "thumbnail": "/titles/119-poster.jpg",
+      "heroImage": "/titles/119-hero.jpg",
+      "synopsis": "Atlas Bloom is a fictional series about journey, hope told through a uplifting lens.",
+      "language": "English",
+      "seasonCount": 3,
+      "episodeCount": 24
+    },
+    {
+      "id": 120,
+      "slug": "quantum-drift",
+      "title": "Quantum Drift",
+      "type": "movie",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "tags": [
+        "rift",
+        "time",
+        "chase",
+        "future"
+      ],
+      "mood": "exciting",
+      "pace": "fast",
+      "year": 2024,
+      "durationMinutes": 122,
+      "rating": "PG-13",
+      "matchScore": 75,
+      "isTrending": true,
+      "isNewRelease": true,
+      "popularity": 89,
+      "criticsScore": 82,
+      "thumbnail": "/titles/120-poster.jpg",
+      "heroImage": "/titles/120-hero.jpg",
+      "synopsis": "Quantum Drift is a fictional movie about rift, time told through a exciting lens.",
+      "language": "English"
+    },
+    {
+      "id": 121,
+      "slug": "paper-kingdom",
+      "title": "Paper Kingdom",
+      "type": "movie",
+      "genres": [
+        "Drama"
+      ],
+      "tags": [
+        "family",
+        "legacy",
+        "small-town",
+        "inheritance"
+      ],
+      "mood": "warm",
+      "pace": "slow",
+      "year": 2021,
+      "durationMinutes": 104,
+      "rating": "PG-13",
+      "matchScore": 77,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 70,
+      "criticsScore": 78,
+      "thumbnail": "/titles/121-poster.jpg",
+      "heroImage": "/titles/121-hero.jpg",
+      "synopsis": "Paper Kingdom is a fictional movie about family, legacy told through a warm lens.",
+      "language": "English"
+    },
+    {
+      "id": 122,
+      "slug": "iron-veil",
+      "title": "Iron Veil",
+      "type": "series",
+      "genres": [
+        "Thriller",
+        "Crime"
+      ],
+      "tags": [
+        "espionage",
+        "double-agent",
+        "cold-war",
+        "cover"
+      ],
+      "mood": "tense",
+      "pace": "medium",
+      "year": 2022,
+      "durationMinutes": 51,
+      "rating": "TV-MA",
+      "matchScore": 95,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 82,
+      "criticsScore": 84,
+      "thumbnail": "/titles/122-poster.jpg",
+      "heroImage": "/titles/122-hero.jpg",
+      "synopsis": "Iron Veil is a fictional series about espionage, double-agent told through a tense lens.",
+      "language": "English",
+      "seasonCount": 3,
+      "episodeCount": 18
+    },
+    {
+      "id": 123,
+      "slug": "blue-furnace",
+      "title": "Blue Furnace",
+      "type": "movie",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "tags": [
+        "volcano",
+        "rescue",
+        "expedition",
+        "heat"
+      ],
+      "mood": "intense",
+      "pace": "fast",
+      "year": 2020,
+      "durationMinutes": 111,
+      "rating": "PG-13",
+      "matchScore": 73,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 71,
+      "criticsScore": 70,
+      "thumbnail": "/titles/123-poster.jpg",
+      "heroImage": "/titles/123-hero.jpg",
+      "synopsis": "Blue Furnace is a fictional movie about volcano, rescue told through a intense lens.",
+      "language": "English"
+    },
+    {
+      "id": 124,
+      "slug": "static-bloom",
+      "title": "Static Bloom",
+      "type": "series",
+      "genres": [
+        "Sci-Fi",
+        "Drama"
+      ],
+      "tags": [
+        "AI",
+        "music",
+        "identity",
+        "fame"
+      ],
+      "mood": "reflective",
+      "pace": "medium",
+      "year": 2024,
+      "durationMinutes": 47,
+      "rating": "TV-14",
+      "matchScore": 83,
+      "isTrending": true,
+      "isNewRelease": true,
+      "popularity": 85,
+      "criticsScore": 88,
+      "thumbnail": "/titles/124-poster.jpg",
+      "heroImage": "/titles/124-hero.jpg",
+      "synopsis": "Static Bloom is a fictional series about AI, music told through a reflective lens.",
+      "language": "English",
+      "seasonCount": 1,
+      "episodeCount": 8
+    },
+    {
+      "id": 125,
+      "slug": "cold-avenue",
+      "title": "Cold Avenue",
+      "type": "movie",
+      "genres": [
+        "Crime",
+        "Mystery"
+      ],
+      "tags": [
+        "detective",
+        "winter",
+        "serial",
+        "alley"
+      ],
+      "mood": "grim",
+      "pace": "slow",
+      "year": 2023,
+      "durationMinutes": 109,
+      "rating": "R",
+      "matchScore": 98,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 77,
+      "criticsScore": 80,
+      "thumbnail": "/titles/125-poster.jpg",
+      "heroImage": "/titles/125-hero.jpg",
+      "synopsis": "Cold Avenue is a fictional movie about detective, winter told through a grim lens.",
+      "language": "English"
+    },
+    {
+      "id": 126,
+      "slug": "skyline-reckoning",
+      "title": "Skyline Reckoning",
+      "type": "movie",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "tags": [
+        "skyscraper",
+        "hostage",
+        "infiltration",
+        "night"
+      ],
+      "mood": "intense",
+      "pace": "fast",
+      "year": 2024,
+      "durationMinutes": 116,
+      "rating": "PG-13",
+      "matchScore": 82,
+      "isTrending": true,
+      "isNewRelease": true,
+      "popularity": 86,
+      "criticsScore": 77,
+      "thumbnail": "/titles/126-poster.jpg",
+      "heroImage": "/titles/126-hero.jpg",
+      "synopsis": "Skyline Reckoning is a fictional movie about skyscraper, hostage told through a intense lens.",
+      "language": "English"
+    },
+    {
+      "id": 127,
+      "slug": "second-horizon",
+      "title": "Second Horizon",
+      "type": "series",
+      "genres": [
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "tags": [
+        "colony",
+        "frontier",
+        "survival",
+        "ethics"
+      ],
+      "mood": "hopeful",
+      "pace": "medium",
+      "year": 2021,
+      "durationMinutes": 54,
+      "rating": "TV-14",
+      "matchScore": 90,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 79,
+      "criticsScore": 84,
+      "thumbnail": "/titles/127-poster.jpg",
+      "heroImage": "/titles/127-hero.jpg",
+      "synopsis": "Second Horizon is a fictional series about colony, frontier told through a hopeful lens.",
+      "language": "English",
+      "seasonCount": 3,
+      "episodeCount": 18
+    },
+    {
+      "id": 128,
+      "slug": "liminal-house",
+      "title": "Liminal House",
+      "type": "movie",
+      "genres": [
+        "Psychological",
+        "Mystery"
+      ],
+      "tags": [
+        "house",
+        "dream",
+        "hallway",
+        "trauma"
+      ],
+      "mood": "uneasy",
+      "pace": "slow",
+      "year": 2022,
+      "durationMinutes": 101,
+      "rating": "PG-13",
+      "matchScore": 94,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 74,
+      "criticsScore": 81,
+      "thumbnail": "/titles/128-poster.jpg",
+      "heroImage": "/titles/128-hero.jpg",
+      "synopsis": "Liminal House is a fictional movie about house, dream told through a uneasy lens.",
+      "language": "English"
+    },
+    {
+      "id": 129,
+      "slug": "circuit-saints",
+      "title": "Circuit Saints",
+      "type": "series",
+      "genres": [
+        "Sci-Fi",
+        "Crime"
+      ],
+      "tags": [
+        "hackers",
+        "faith",
+        "algorithm",
+        "underground"
+      ],
+      "mood": "tense",
+      "pace": "fast",
+      "year": 2023,
+      "durationMinutes": 45,
+      "rating": "TV-MA",
+      "matchScore": 85,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 83,
+      "criticsScore": 86,
+      "thumbnail": "/titles/129-poster.jpg",
+      "heroImage": "/titles/129-hero.jpg",
+      "synopsis": "Circuit Saints is a fictional series about hackers, faith told through a tense lens.",
+      "language": "English",
+      "seasonCount": 5,
+      "episodeCount": 30
+    },
+    {
+      "id": 130,
+      "slug": "afterlight",
+      "title": "Afterlight",
+      "type": "movie",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "tags": [
+        "grief",
+        "light",
+        "memory",
+        "afterlife"
+      ],
+      "mood": "emotional",
+      "pace": "slow",
+      "year": 2020,
+      "durationMinutes": 107,
+      "rating": "PG-13",
+      "matchScore": 83,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 69,
+      "criticsScore": 84,
+      "thumbnail": "/titles/130-poster.jpg",
+      "heroImage": "/titles/130-hero.jpg",
+      "synopsis": "Afterlight is a fictional movie about grief, light told through a emotional lens.",
+      "language": "English"
+    },
+    {
+      "id": 131,
+      "slug": "black-parallax",
+      "title": "Black Parallax",
+      "type": "series",
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "tags": [
+        "observatory",
+        "anomaly",
+        "secret",
+        "physics"
+      ],
+      "mood": "brooding",
+      "pace": "medium",
+      "year": 2024,
+      "durationMinutes": 50,
+      "rating": "TV-14",
+      "matchScore": 73,
+      "isTrending": true,
+      "isNewRelease": true,
+      "popularity": 88,
+      "criticsScore": 90,
+      "thumbnail": "/titles/131-poster.jpg",
+      "heroImage": "/titles/131-hero.jpg",
+      "synopsis": "Black Parallax is a fictional series about observatory, anomaly told through a brooding lens.",
+      "language": "English",
+      "seasonCount": 5,
+      "episodeCount": 40
+    },
+    {
+      "id": 132,
+      "slug": "hinter-city",
+      "title": "Hinter City",
+      "type": "movie",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "tags": [
+        "city",
+        "gang",
+        "election",
+        "whistleblower"
+      ],
+      "mood": "urgent",
+      "pace": "fast",
+      "year": 2023,
+      "durationMinutes": 114,
+      "rating": "R",
+      "matchScore": 97,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 78,
+      "criticsScore": 76,
+      "thumbnail": "/titles/132-poster.jpg",
+      "heroImage": "/titles/132-hero.jpg",
+      "synopsis": "Hinter City is a fictional movie about city, gang told through a urgent lens.",
+      "language": "English"
+    },
+    {
+      "id": 133,
+      "slug": "north-relay",
+      "title": "North Relay",
+      "type": "series",
+      "genres": [
+        "Mystery",
+        "Drama"
+      ],
+      "tags": [
+        "snow",
+        "station",
+        "missing",
+        "community"
+      ],
+      "mood": "somber",
+      "pace": "slow",
+      "year": 2021,
+      "durationMinutes": 52,
+      "rating": "TV-14",
+      "matchScore": 91,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 72,
+      "criticsScore": 82,
+      "thumbnail": "/titles/133-poster.jpg",
+      "heroImage": "/titles/133-hero.jpg",
+      "synopsis": "North Relay is a fictional series about snow, station told through a somber lens.",
+      "language": "English",
+      "seasonCount": 5,
+      "episodeCount": 40
+    },
+    {
+      "id": 134,
+      "slug": "chrome-harbor",
+      "title": "Chrome Harbor",
+      "type": "movie",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "tags": [
+        "dockyards",
+        "robots",
+        "smugglers",
+        "storm"
+      ],
+      "mood": "exciting",
+      "pace": "fast",
+      "year": 2024,
+      "durationMinutes": 120,
+      "rating": "PG-13",
+      "matchScore": 89,
+      "isTrending": false,
+      "isNewRelease": true,
+      "popularity": 84,
+      "criticsScore": 79,
+      "thumbnail": "/titles/134-poster.jpg",
+      "heroImage": "/titles/134-hero.jpg",
+      "synopsis": "Chrome Harbor is a fictional movie about dockyards, robots told through a exciting lens.",
+      "language": "English"
+    },
+    {
+      "id": 135,
+      "slug": "velvet-static",
+      "title": "Velvet Static",
+      "type": "series",
+      "genres": [
+        "Psychological",
+        "Drama"
+      ],
+      "tags": [
+        "celebrity",
+        "obsession",
+        "media",
+        "descent"
+      ],
+      "mood": "uneasy",
+      "pace": "medium",
+      "year": 2022,
+      "durationMinutes": 49,
+      "rating": "TV-MA",
+      "matchScore": 73,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 76,
+      "criticsScore": 83,
+      "thumbnail": "/titles/135-poster.jpg",
+      "heroImage": "/titles/135-hero.jpg",
+      "synopsis": "Velvet Static is a fictional series about celebrity, obsession told through a uneasy lens.",
+      "language": "English",
+      "seasonCount": 1,
+      "episodeCount": 7
+    },
+    {
+      "id": 136,
+      "slug": "ocean-null",
+      "title": "Ocean Null",
+      "type": "movie",
+      "genres": [
+        "Sci-Fi",
+        "Mystery"
+      ],
+      "tags": [
+        "deep-sea",
+        "signal",
+        "research",
+        "abyss"
+      ],
+      "mood": "tense",
+      "pace": "slow",
+      "year": 2023,
+      "durationMinutes": 111,
+      "rating": "PG-13",
+      "matchScore": 95,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 81,
+      "criticsScore": 85,
+      "thumbnail": "/titles/136-poster.jpg",
+      "heroImage": "/titles/136-hero.jpg",
+      "synopsis": "Ocean Null is a fictional movie about deep-sea, signal told through a tense lens.",
+      "language": "English"
+    },
+    {
+      "id": 137,
+      "slug": "firebreak",
+      "title": "Firebreak",
+      "type": "series",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "tags": [
+        "wildfire",
+        "rescue",
+        "command",
+        "sacrifice"
+      ],
+      "mood": "intense",
+      "pace": "fast",
+      "year": 2024,
+      "durationMinutes": 46,
+      "rating": "TV-14",
+      "matchScore": 80,
+      "isTrending": true,
+      "isNewRelease": true,
+      "popularity": 87,
+      "criticsScore": 80,
+      "thumbnail": "/titles/137-poster.jpg",
+      "heroImage": "/titles/137-hero.jpg",
+      "synopsis": "Firebreak is a fictional series about wildfire, rescue told through a intense lens.",
+      "language": "English",
+      "seasonCount": 1,
+      "episodeCount": 7
+    },
+    {
+      "id": 138,
+      "slug": "lantern-code",
+      "title": "Lantern Code",
+      "type": "movie",
+      "genres": [
+        "Mystery",
+        "Adventure"
+      ],
+      "tags": [
+        "artifact",
+        "desert",
+        "cipher",
+        "legend"
+      ],
+      "mood": "curious",
+      "pace": "medium",
+      "year": 2021,
+      "durationMinutes": 113,
+      "rating": "PG-13",
+      "matchScore": 98,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 73,
+      "criticsScore": 77,
+      "thumbnail": "/titles/138-poster.jpg",
+      "heroImage": "/titles/138-hero.jpg",
+      "synopsis": "Lantern Code is a fictional movie about artifact, desert told through a curious lens.",
+      "language": "English"
+    },
+    {
+      "id": 139,
+      "slug": "orbit-house",
+      "title": "Orbit House",
+      "type": "series",
+      "genres": [
+        "Sci-Fi",
+        "Drama"
+      ],
+      "tags": [
+        "station",
+        "family",
+        "politics",
+        "orbit"
+      ],
+      "mood": "reflective",
+      "pace": "medium",
+      "year": 2022,
+      "durationMinutes": 58,
+      "rating": "TV-14",
+      "matchScore": 74,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 80,
+      "criticsScore": 86,
+      "thumbnail": "/titles/139-poster.jpg",
+      "heroImage": "/titles/139-hero.jpg",
+      "synopsis": "Orbit House is a fictional series about station, family told through a reflective lens.",
+      "language": "English",
+      "seasonCount": 4,
+      "episodeCount": 32
+    },
+    {
+      "id": 140,
+      "slug": "silent-radius",
+      "title": "Silent Radius",
+      "type": "movie",
+      "genres": [
+        "Thriller",
+        "Psychological"
+      ],
+      "tags": [
+        "suburb",
+        "stalker",
+        "camera",
+        "fear"
+      ],
+      "mood": "tense",
+      "pace": "fast",
+      "year": 2024,
+      "durationMinutes": 103,
+      "rating": "R",
+      "matchScore": 85,
+      "isTrending": true,
+      "isNewRelease": true,
+      "popularity": 82,
+      "criticsScore": 78,
+      "thumbnail": "/titles/140-poster.jpg",
+      "heroImage": "/titles/140-hero.jpg",
+      "synopsis": "Silent Radius is a fictional movie about suburb, stalker told through a tense lens.",
+      "language": "English"
+    },
+    {
+      "id": 141,
+      "slug": "cascade-theory",
+      "title": "Cascade Theory",
+      "type": "series",
+      "genres": [
+        "Sci-Fi",
+        "Psychological"
+      ],
+      "tags": [
+        "cause",
+        "effect",
+        "lab",
+        "collapse"
+      ],
+      "mood": "uneasy",
+      "pace": "medium",
+      "year": 2023,
+      "durationMinutes": 48,
+      "rating": "TV-14",
+      "matchScore": 82,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 84,
+      "criticsScore": 87,
+      "thumbnail": "/titles/141-poster.jpg",
+      "heroImage": "/titles/141-hero.jpg",
+      "synopsis": "Cascade Theory is a fictional series about cause, effect told through a uneasy lens.",
+      "language": "English",
+      "seasonCount": 2,
+      "episodeCount": 16
+    },
+    {
+      "id": 142,
+      "slug": "harbor-nine",
+      "title": "Harbor Nine",
+      "type": "movie",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "tags": [
+        "port",
+        "siblings",
+        "debt",
+        "crime"
+      ],
+      "mood": "brooding",
+      "pace": "slow",
+      "year": 2020,
+      "durationMinutes": 108,
+      "rating": "R",
+      "matchScore": 82,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 68,
+      "criticsScore": 75,
+      "thumbnail": "/titles/142-poster.jpg",
+      "heroImage": "/titles/142-hero.jpg",
+      "synopsis": "Harbor Nine is a fictional movie about port, siblings told through a brooding lens.",
+      "language": "English"
+    },
+    {
+      "id": 143,
+      "slug": "prism-valley",
+      "title": "Prism Valley",
+      "type": "series",
+      "genres": [
+        "Adventure",
+        "Drama"
+      ],
+      "tags": [
+        "valley",
+        "community",
+        "discovery",
+        "hope"
+      ],
+      "mood": "uplifting",
+      "pace": "medium",
+      "year": 2024,
+      "durationMinutes": 44,
+      "rating": "TV-PG",
+      "matchScore": 77,
+      "isTrending": true,
+      "isNewRelease": true,
+      "popularity": 74,
+      "criticsScore": 79,
+      "thumbnail": "/titles/143-poster.jpg",
+      "heroImage": "/titles/143-hero.jpg",
+      "synopsis": "Prism Valley is a fictional series about valley, community told through a uplifting lens.",
+      "language": "English",
+      "seasonCount": 1,
+      "episodeCount": 10
+    },
+    {
+      "id": 144,
+      "slug": "terminal-dust",
+      "title": "Terminal Dust",
+      "type": "movie",
+      "genres": [
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "tags": [
+        "desert",
+        "train",
+        "colony",
+        "pursuit"
+      ],
+      "mood": "exciting",
+      "pace": "fast",
+      "year": 2023,
+      "durationMinutes": 119,
+      "rating": "PG-13",
+      "matchScore": 91,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 83,
+      "criticsScore": 78,
+      "thumbnail": "/titles/144-poster.jpg",
+      "heroImage": "/titles/144-hero.jpg",
+      "synopsis": "Terminal Dust is a fictional movie about desert, train told through a exciting lens.",
+      "language": "English"
+    },
+    {
+      "id": 145,
+      "slug": "mercury-thread",
+      "title": "Mercury Thread",
+      "type": "series",
+      "genres": [
+        "Thriller",
+        "Crime"
+      ],
+      "tags": [
+        "politics",
+        "journalist",
+        "leaks",
+        "coverup"
+      ],
+      "mood": "urgent",
+      "pace": "fast",
+      "year": 2022,
+      "durationMinutes": 47,
+      "rating": "TV-MA",
+      "matchScore": 76,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 81,
+      "criticsScore": 84,
+      "thumbnail": "/titles/145-poster.jpg",
+      "heroImage": "/titles/145-hero.jpg",
+      "synopsis": "Mercury Thread is a fictional series about politics, journalist told through a urgent lens.",
+      "language": "English",
+      "seasonCount": 5,
+      "episodeCount": 35
+    },
+    {
+      "id": 146,
+      "slug": "aurora-trial",
+      "title": "Aurora Trial",
+      "type": "movie",
+      "genres": [
+        "Sci-Fi",
+        "Drama"
+      ],
+      "tags": [
+        "courtroom",
+        "alien",
+        "morality",
+        "truth"
+      ],
+      "mood": "reflective",
+      "pace": "medium",
+      "year": 2024,
+      "durationMinutes": 121,
+      "rating": "PG-13",
+      "matchScore": 76,
+      "isTrending": true,
+      "isNewRelease": true,
+      "popularity": 85,
+      "criticsScore": 88,
+      "thumbnail": "/titles/146-poster.jpg",
+      "heroImage": "/titles/146-hero.jpg",
+      "synopsis": "Aurora Trial is a fictional movie about courtroom, alien told through a reflective lens.",
+      "language": "English"
+    },
+    {
+      "id": 147,
+      "slug": "night-glass",
+      "title": "Night Glass",
+      "type": "series",
+      "genres": [
+        "Mystery",
+        "Crime"
+      ],
+      "tags": [
+        "hotel",
+        "murder",
+        "mirrors",
+        "secrets"
+      ],
+      "mood": "eerie",
+      "pace": "slow",
+      "year": 2021,
+      "durationMinutes": 51,
+      "rating": "TV-14",
+      "matchScore": 85,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 77,
+      "criticsScore": 82,
+      "thumbnail": "/titles/147-poster.jpg",
+      "heroImage": "/titles/147-hero.jpg",
+      "synopsis": "Night Glass is a fictional series about hotel, murder told through a eerie lens.",
+      "language": "English",
+      "seasonCount": 4,
+      "episodeCount": 32
+    },
+    {
+      "id": 148,
+      "slug": "faultline-hearts",
+      "title": "Faultline Hearts",
+      "type": "movie",
+      "genres": [
+        "Drama",
+        "Psychological"
+      ],
+      "tags": [
+        "relationship",
+        "city",
+        "quake",
+        "rebuild"
+      ],
+      "mood": "emotional",
+      "pace": "slow",
+      "year": 2023,
+      "durationMinutes": 109,
+      "rating": "PG-13",
+      "matchScore": 91,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 71,
+      "criticsScore": 80,
+      "thumbnail": "/titles/148-poster.jpg",
+      "heroImage": "/titles/148-hero.jpg",
+      "synopsis": "Faultline Hearts is a fictional movie about relationship, city told through a emotional lens.",
+      "language": "English"
+    },
+    {
+      "id": 149,
+      "slug": "echo-meridian",
+      "title": "Echo Meridian",
+      "type": "series",
+      "genres": [
+        "Sci-Fi",
+        "Adventure"
+      ],
+      "tags": [
+        "signal",
+        "maps",
+        "stars",
+        "journey"
+      ],
+      "mood": "awe",
+      "pace": "medium",
+      "year": 2024,
+      "durationMinutes": 56,
+      "rating": "TV-14",
+      "matchScore": 93,
+      "isTrending": true,
+      "isNewRelease": true,
+      "popularity": 86,
+      "criticsScore": 89,
+      "thumbnail": "/titles/149-poster.jpg",
+      "heroImage": "/titles/149-hero.jpg",
+      "synopsis": "Echo Meridian is a fictional series about signal, maps told through a awe lens.",
+      "language": "English",
+      "seasonCount": 5,
+      "episodeCount": 35
+    },
+    {
+      "id": 150,
+      "slug": "zero-harbor",
+      "title": "Zero Harbor",
+      "type": "movie",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "tags": [
+        "submarine",
+        "port",
+        "blackout",
+        "race"
+      ],
+      "mood": "intense",
+      "pace": "fast",
+      "year": 2022,
+      "durationMinutes": 117,
+      "rating": "PG-13",
+      "matchScore": 92,
+      "isTrending": false,
+      "isNewRelease": false,
+      "popularity": 80,
+      "criticsScore": 76,
+      "thumbnail": "/titles/150-poster.jpg",
+      "heroImage": "/titles/150-hero.jpg",
+      "synopsis": "Zero Harbor is a fictional movie about submarine, port told through a intense lens.",
       "language": "English"
     }
   ],
@@ -285,16 +1580,29 @@
         102,
         104,
         105,
-        109
+        109,
+        112,
+        115,
+        120,
+        124,
+        126
       ]
     },
     {
       "id": 2,
-      "key": "continue-watching",
-      "title": "Continue Watching",
+      "key": "new-releases",
+      "title": "New Releases",
       "titleIds": [
-        105,
-        106
+        101,
+        104,
+        109,
+        112,
+        115,
+        120,
+        124,
+        126,
+        131,
+        134
       ]
     },
     {
@@ -302,10 +1610,12 @@
       "key": "top-picks",
       "title": "Top Picks for You",
       "titleIds": [
-        101,
-        108,
+        105,
+        102,
         109,
-        110
+        146,
+        149,
+        131
       ]
     },
     {
@@ -313,9 +1623,16 @@
       "key": "action-thrillers",
       "title": "Action Thrillers",
       "titleIds": [
+        101,
         104,
         107,
-        110
+        110,
+        113,
+        116,
+        118,
+        120,
+        123,
+        126
       ]
     },
     {
@@ -323,10 +1640,118 @@
       "key": "cerebral-sci-fi",
       "title": "Cerebral Sci-Fi",
       "titleIds": [
+        101,
+        102,
+        105,
+        107,
+        108,
+        109,
+        112,
+        115,
+        120,
+        124
+      ]
+    },
+    {
+      "id": 6,
+      "key": "continue-watching",
+      "title": "Continue Watching",
+      "titleIds": [
+        105,
+        106,
+        109,
+        137
+      ]
+    },
+    {
+      "id": 7,
+      "key": "because-you-watched-parallel-minds",
+      "title": "Because You Watched Parallel Minds",
+      "titleIds": [
+        102,
+        109,
+        115,
+        131,
+        140,
+        149
+      ]
+    },
+    {
+      "id": 8,
+      "key": "critically-acclaimed",
+      "title": "Critically Acclaimed",
+      "titleIds": [
         102,
         105,
         108,
-        109
+        115,
+        117,
+        124,
+        129,
+        131,
+        136,
+        139
+      ]
+    },
+    {
+      "id": 9,
+      "key": "hidden-gems",
+      "title": "Hidden Gems",
+      "titleIds": [
+        103,
+        111,
+        117,
+        128,
+        130,
+        133,
+        135,
+        148
+      ]
+    },
+    {
+      "id": 10,
+      "key": "late-night-mysteries",
+      "title": "Late Night Mysteries",
+      "titleIds": [
+        103,
+        106,
+        117,
+        125,
+        128,
+        133,
+        136,
+        147
+      ]
+    },
+    {
+      "id": 11,
+      "key": "award-winners",
+      "title": "Award Winners",
+      "titleIds": [
+        102,
+        105,
+        108,
+        115,
+        117,
+        124,
+        129,
+        131,
+        136,
+        139
+      ]
+    },
+    {
+      "id": 12,
+      "key": "only-on-streamhub",
+      "title": "Only on StreamHub",
+      "titleIds": [
+        101,
+        105,
+        109,
+        124,
+        131,
+        145,
+        150
       ]
     }
   ],
@@ -334,79 +1759,639 @@
     {
       "id": 1,
       "profileId": 1,
-      "titleId": 105,
-      "watchedMinutes": 44,
-      "completionPercent": 92,
-      "completed": true,
-      "liked": true,
-      "lastWatchedAt": "2026-03-21T20:30:00Z"
+      "titleId": 107,
+      "watchedMinutes": 79,
+      "completionPercent": 69,
+      "completed": false,
+      "liked": false,
+      "lastWatchedAt": "2025-11-30T03:31:00Z"
     },
     {
       "id": 2,
       "profileId": 1,
-      "titleId": 106,
-      "watchedMinutes": 26,
-      "completionPercent": 25,
+      "titleId": 109,
+      "watchedMinutes": 31,
+      "completionPercent": 23,
       "completed": false,
       "liked": false,
-      "lastWatchedAt": "2026-03-20T22:10:00Z"
+      "lastWatchedAt": "2026-01-15T06:44:00Z"
     },
     {
       "id": 3,
       "profileId": 1,
-      "titleId": 102,
-      "watchedMinutes": 52,
-      "completionPercent": 100,
+      "titleId": 110,
+      "watchedMinutes": 98,
+      "completionPercent": 91,
       "completed": true,
       "liked": true,
-      "lastWatchedAt": "2026-03-18T21:00:00Z"
+      "lastWatchedAt": "2026-02-04T12:46:00Z"
     },
     {
       "id": 4,
-      "profileId": 2,
-      "titleId": 104,
-      "watchedMinutes": 60,
-      "completionPercent": 48,
-      "completed": false,
+      "profileId": 1,
+      "titleId": 102,
+      "watchedMinutes": 42,
+      "completionPercent": 82,
+      "completed": true,
       "liked": true,
-      "lastWatchedAt": "2026-03-22T19:45:00Z"
+      "lastWatchedAt": "2026-03-16T22:05:00Z"
     },
     {
+      "id": 5,
       "profileId": 1,
+      "titleId": 112,
+      "watchedMinutes": 33,
+      "completionPercent": 26,
+      "completed": false,
+      "liked": true,
+      "lastWatchedAt": "2026-02-01T04:56:00Z"
+    },
+    {
+      "id": 6,
+      "profileId": 1,
+      "titleId": 104,
+      "watchedMinutes": 121,
+      "completionPercent": 97,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2026-01-19T15:25:00Z"
+    },
+    {
+      "id": 7,
+      "profileId": 1,
+      "titleId": 113,
+      "watchedMinutes": 35,
+      "completionPercent": 78,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2026-03-13T02:04:00Z"
+    },
+    {
+      "id": 8,
+      "profileId": 1,
+      "titleId": 118,
+      "watchedMinutes": 91,
+      "completionPercent": 86,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2026-02-12T20:42:00Z"
+    },
+    {
+      "id": 9,
+      "profileId": 1,
+      "titleId": 115,
+      "watchedMinutes": 45,
+      "completionPercent": 92,
+      "completed": true,
+      "liked": false,
+      "lastWatchedAt": "2025-12-25T00:44:00Z"
+    },
+    {
+      "id": 10,
+      "profileId": 1,
+      "titleId": 105,
+      "watchedMinutes": 39,
+      "completionPercent": 83,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2026-03-14T03:41:00Z"
+    },
+    {
+      "id": 11,
+      "profileId": 1,
+      "titleId": 101,
+      "watchedMinutes": 110,
+      "completionPercent": 94,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2026-03-08T12:12:00Z"
+    },
+    {
+      "id": 12,
+      "profileId": 1,
+      "titleId": 108,
+      "watchedMinutes": 40,
+      "completionPercent": 73,
+      "completed": false,
+      "liked": true,
+      "lastWatchedAt": "2026-01-10T13:29:00Z"
+    },
+    {
+      "id": 13,
+      "profileId": 2,
       "titleId": 109,
-      "watchedMinutes": 0,
-      "completionPercent": 0,
+      "watchedMinutes": 120,
+      "completionPercent": 89,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2026-01-27T00:57:00Z"
+    },
+    {
+      "id": 14,
+      "profileId": 2,
+      "titleId": 105,
+      "watchedMinutes": 47,
+      "completionPercent": 98,
+      "completed": true,
+      "liked": false,
+      "lastWatchedAt": "2026-02-04T00:39:00Z"
+    },
+    {
+      "id": 15,
+      "profileId": 2,
+      "titleId": 101,
+      "watchedMinutes": 95,
+      "completionPercent": 81,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2026-03-03T06:32:00Z"
+    },
+    {
+      "id": 16,
+      "profileId": 2,
+      "titleId": 104,
+      "watchedMinutes": 36,
+      "completionPercent": 29,
       "completed": false,
       "liked": false,
-      "lastWatchedAt": "2026-03-25T04:30:29.723Z",
-      "id": 5
+      "lastWatchedAt": "2026-02-24T21:32:00Z"
+    },
+    {
+      "id": 17,
+      "profileId": 2,
+      "titleId": 110,
+      "watchedMinutes": 102,
+      "completionPercent": 95,
+      "completed": true,
+      "liked": false,
+      "lastWatchedAt": "2026-01-03T06:07:00Z"
+    },
+    {
+      "id": 18,
+      "profileId": 2,
+      "titleId": 118,
+      "watchedMinutes": 18,
+      "completionPercent": 17,
+      "completed": false,
+      "liked": true,
+      "lastWatchedAt": "2025-12-09T16:50:00Z"
+    },
+    {
+      "id": 19,
+      "profileId": 2,
+      "titleId": 113,
+      "watchedMinutes": 42,
+      "completionPercent": 93,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2026-02-04T22:50:00Z"
+    },
+    {
+      "id": 20,
+      "profileId": 2,
+      "titleId": 107,
+      "watchedMinutes": 103,
+      "completionPercent": 90,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2025-12-17T09:42:00Z"
+    },
+    {
+      "id": 21,
+      "profileId": 2,
+      "titleId": 116,
+      "watchedMinutes": 111,
+      "completionPercent": 95,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2026-01-24T19:48:00Z"
+    },
+    {
+      "id": 22,
+      "profileId": 2,
+      "titleId": 120,
+      "watchedMinutes": 15,
+      "completionPercent": 13,
+      "completed": false,
+      "liked": false,
+      "lastWatchedAt": "2026-01-17T22:13:00Z"
+    },
+    {
+      "id": 23,
+      "profileId": 3,
+      "titleId": 114,
+      "watchedMinutes": 112,
+      "completionPercent": 100,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2025-12-30T03:06:00Z"
+    },
+    {
+      "id": 24,
+      "profileId": 3,
+      "titleId": 123,
+      "watchedMinutes": 75,
+      "completionPercent": 68,
+      "completed": false,
+      "liked": false,
+      "lastWatchedAt": "2025-12-01T22:55:00Z"
+    },
+    {
+      "id": 25,
+      "profileId": 3,
+      "titleId": 108,
+      "watchedMinutes": 47,
+      "completionPercent": 86,
+      "completed": true,
+      "liked": false,
+      "lastWatchedAt": "2026-02-13T19:20:00Z"
+    },
+    {
+      "id": 26,
+      "profileId": 3,
+      "titleId": 119,
+      "watchedMinutes": 47,
+      "completionPercent": 83,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2026-01-16T01:33:00Z"
+    },
+    {
+      "id": 27,
+      "profileId": 3,
+      "titleId": 121,
+      "watchedMinutes": 84,
+      "completionPercent": 81,
+      "completed": true,
+      "liked": false,
+      "lastWatchedAt": "2025-12-04T01:03:00Z"
+    },
+    {
+      "id": 28,
+      "profileId": 3,
+      "titleId": 112,
+      "watchedMinutes": 12,
+      "completionPercent": 10,
+      "completed": false,
+      "liked": true,
+      "lastWatchedAt": "2026-01-12T06:51:00Z"
+    },
+    {
+      "id": 29,
+      "profileId": 3,
+      "titleId": 102,
+      "watchedMinutes": 41,
+      "completionPercent": 79,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2025-12-02T22:03:00Z"
+    },
+    {
+      "id": 30,
+      "profileId": 3,
+      "titleId": 127,
+      "watchedMinutes": 53,
+      "completionPercent": 99,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2026-03-14T12:11:00Z"
+    },
+    {
+      "id": 31,
+      "profileId": 3,
+      "titleId": 111,
+      "watchedMinutes": 45,
+      "completionPercent": 91,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2025-12-22T19:01:00Z"
+    },
+    {
+      "id": 32,
+      "profileId": 3,
+      "titleId": 106,
+      "watchedMinutes": 84,
+      "completionPercent": 83,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2025-12-14T18:04:00Z"
+    },
+    {
+      "id": 33,
+      "profileId": 3,
+      "titleId": 103,
+      "watchedMinutes": 91,
+      "completionPercent": 83,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2026-02-13T10:09:00Z"
+    },
+    {
+      "id": 34,
+      "profileId": 3,
+      "titleId": 124,
+      "watchedMinutes": 39,
+      "completionPercent": 85,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2025-12-17T01:54:00Z"
+    },
+    {
+      "id": 35,
+      "profileId": 4,
+      "titleId": 103,
+      "watchedMinutes": 47,
+      "completionPercent": 43,
+      "completed": false,
+      "liked": false,
+      "lastWatchedAt": "2026-03-03T10:18:00Z"
+    },
+    {
+      "id": 36,
+      "profileId": 4,
+      "titleId": 128,
+      "watchedMinutes": 99,
+      "completionPercent": 99,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2026-03-05T04:24:00Z"
+    },
+    {
+      "id": 37,
+      "profileId": 4,
+      "titleId": 114,
+      "watchedMinutes": 6,
+      "completionPercent": 6,
+      "completed": false,
+      "liked": false,
+      "lastWatchedAt": "2026-03-01T10:10:00Z"
+    },
+    {
+      "id": 38,
+      "profileId": 4,
+      "titleId": 125,
+      "watchedMinutes": 106,
+      "completionPercent": 98,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2026-01-30T09:17:00Z"
+    },
+    {
+      "id": 39,
+      "profileId": 4,
+      "titleId": 115,
+      "watchedMinutes": 32,
+      "completionPercent": 66,
+      "completed": false,
+      "liked": true,
+      "lastWatchedAt": "2025-12-16T00:50:00Z"
+    },
+    {
+      "id": 40,
+      "profileId": 4,
+      "titleId": 110,
+      "watchedMinutes": 93,
+      "completionPercent": 87,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2026-01-05T04:39:00Z"
+    },
+    {
+      "id": 41,
+      "profileId": 4,
+      "titleId": 133,
+      "watchedMinutes": 18,
+      "completionPercent": 36,
+      "completed": false,
+      "liked": false,
+      "lastWatchedAt": "2026-02-27T17:51:00Z"
+    },
+    {
+      "id": 42,
+      "profileId": 4,
+      "titleId": 106,
+      "watchedMinutes": 37,
+      "completionPercent": 37,
+      "completed": false,
+      "liked": true,
+      "lastWatchedAt": "2026-01-08T21:31:00Z"
+    },
+    {
+      "id": 43,
+      "profileId": 4,
+      "titleId": 138,
+      "watchedMinutes": 110,
+      "completionPercent": 98,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2025-12-26T01:36:00Z"
+    },
+    {
+      "id": 44,
+      "profileId": 4,
+      "titleId": 135,
+      "watchedMinutes": 41,
+      "completionPercent": 85,
+      "completed": true,
+      "liked": false,
+      "lastWatchedAt": "2025-12-29T23:03:00Z"
+    },
+    {
+      "id": 45,
+      "profileId": 4,
+      "titleId": 117,
+      "watchedMinutes": 42,
+      "completionPercent": 81,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2026-02-27T18:09:00Z"
+    },
+    {
+      "id": 46,
+      "profileId": 4,
+      "titleId": 136,
+      "watchedMinutes": 104,
+      "completionPercent": 94,
+      "completed": true,
+      "liked": true,
+      "lastWatchedAt": "2026-01-15T16:02:00Z"
     }
   ],
   "watchlist": [
     {
       "id": 1,
       "profileId": 1,
-      "titleId": 101,
-      "addedAt": "2026-03-19T18:00:00Z"
+      "titleId": 150,
+      "addedAt": "2026-03-23T13:59:00Z"
     },
     {
       "id": 2,
       "profileId": 1,
-      "titleId": 109,
-      "addedAt": "2026-03-20T18:45:00Z"
+      "titleId": 137,
+      "addedAt": "2026-02-18T06:46:00Z"
     },
     {
       "id": 3,
+      "profileId": 1,
+      "titleId": 149,
+      "addedAt": "2026-02-18T17:00:00Z"
+    },
+    {
+      "id": 4,
+      "profileId": 1,
+      "titleId": 103,
+      "addedAt": "2026-03-23T01:20:00Z"
+    },
+    {
+      "id": 5,
+      "profileId": 1,
+      "titleId": 133,
+      "addedAt": "2026-03-24T16:56:00Z"
+    },
+    {
+      "id": 6,
+      "profileId": 1,
+      "titleId": 122,
+      "addedAt": "2026-03-25T13:56:00Z"
+    },
+    {
+      "id": 7,
+      "profileId": 1,
+      "titleId": 123,
+      "addedAt": "2026-02-23T16:43:00Z"
+    },
+    {
+      "id": 8,
       "profileId": 2,
+      "titleId": 117,
+      "addedAt": "2026-03-27T09:21:00Z"
+    },
+    {
+      "id": 9,
+      "profileId": 2,
+      "titleId": 102,
+      "addedAt": "2026-02-19T20:56:00Z"
+    },
+    {
+      "id": 10,
+      "profileId": 2,
+      "titleId": 150,
+      "addedAt": "2026-02-21T17:28:00Z"
+    },
+    {
+      "id": 11,
+      "profileId": 2,
+      "titleId": 119,
+      "addedAt": "2026-03-11T19:01:00Z"
+    },
+    {
+      "id": 12,
+      "profileId": 2,
+      "titleId": 128,
+      "addedAt": "2026-03-05T21:04:00Z"
+    },
+    {
+      "id": 13,
+      "profileId": 2,
+      "titleId": 122,
+      "addedAt": "2026-03-12T12:42:00Z"
+    },
+    {
+      "id": 14,
+      "profileId": 2,
+      "titleId": 147,
+      "addedAt": "2026-03-17T09:07:00Z"
+    },
+    {
+      "id": 15,
+      "profileId": 3,
       "titleId": 107,
-      "addedAt": "2026-03-22T17:15:00Z"
+      "addedAt": "2026-03-05T00:10:00Z"
+    },
+    {
+      "id": 16,
+      "profileId": 3,
+      "titleId": 148,
+      "addedAt": "2026-03-07T10:22:00Z"
+    },
+    {
+      "id": 17,
+      "profileId": 3,
+      "titleId": 129,
+      "addedAt": "2026-02-23T20:36:00Z"
+    },
+    {
+      "id": 18,
+      "profileId": 3,
+      "titleId": 144,
+      "addedAt": "2026-02-19T17:44:00Z"
+    },
+    {
+      "id": 19,
+      "profileId": 3,
+      "titleId": 147,
+      "addedAt": "2026-03-25T01:33:00Z"
+    },
+    {
+      "id": 20,
+      "profileId": 3,
+      "titleId": 141,
+      "addedAt": "2026-03-27T07:01:00Z"
+    },
+    {
+      "id": 21,
+      "profileId": 3,
+      "titleId": 128,
+      "addedAt": "2026-02-21T02:14:00Z"
+    },
+    {
+      "id": 22,
+      "profileId": 4,
+      "titleId": 113,
+      "addedAt": "2026-03-03T01:51:00Z"
+    },
+    {
+      "id": 23,
+      "profileId": 4,
+      "titleId": 109,
+      "addedAt": "2026-02-10T17:56:00Z"
+    },
+    {
+      "id": 24,
+      "profileId": 4,
+      "titleId": 147,
+      "addedAt": "2026-03-01T10:39:00Z"
+    },
+    {
+      "id": 25,
+      "profileId": 4,
+      "titleId": 119,
+      "addedAt": "2026-02-21T09:34:00Z"
+    },
+    {
+      "id": 26,
+      "profileId": 4,
+      "titleId": 101,
+      "addedAt": "2026-03-24T17:07:00Z"
+    },
+    {
+      "id": 27,
+      "profileId": 4,
+      "titleId": 126,
+      "addedAt": "2026-03-01T11:03:00Z"
+    },
+    {
+      "id": 28,
+      "profileId": 4,
+      "titleId": 104,
+      "addedAt": "2026-02-06T05:16:00Z"
     }
   ],
   "preferences": [
     {
       "id": 1,
       "profileId": 1,
-      "preferredGenres": [
+      "favoriteGenres": [
         "Sci-Fi",
         "Thriller"
       ],
@@ -414,7 +2399,7 @@
         "tense",
         "intense"
       ],
-      "preferredPace": [
+      "preferredPaces": [
         "medium",
         "fast"
       ],
@@ -425,17 +2410,56 @@
     {
       "id": 2,
       "profileId": 2,
-      "preferredGenres": [
+      "favoriteGenres": [
         "Action",
         "Thriller"
       ],
       "preferredMoods": [
-        "exciting"
+        "exciting",
+        "intense"
       ],
-      "preferredPace": [
+      "preferredPaces": [
         "fast"
       ],
       "dislikedGenres": []
+    },
+    {
+      "id": 3,
+      "profileId": 3,
+      "favoriteGenres": [
+        "Adventure",
+        "Drama"
+      ],
+      "preferredMoods": [
+        "uplifting",
+        "emotional"
+      ],
+      "preferredPaces": [
+        "medium"
+      ],
+      "dislikedGenres": [
+        "Horror"
+      ]
+    },
+    {
+      "id": 4,
+      "profileId": 4,
+      "favoriteGenres": [
+        "Mystery",
+        "Psychological"
+      ],
+      "preferredMoods": [
+        "eerie",
+        "uneasy",
+        "brooding"
+      ],
+      "preferredPaces": [
+        "slow",
+        "medium"
+      ],
+      "dislikedGenres": [
+        "Comedy"
+      ]
     }
   ],
   "recommendationSeeds": [
@@ -444,15 +2468,15 @@
       "profileId": 1,
       "context": "home",
       "seedTitleIds": [
-        102,
-        105
+        110,
+        102
       ],
       "candidateTitleIds": [
+        107,
         101,
-        109,
-        108,
         104,
-        110
+        105,
+        108
       ]
     },
     {
@@ -460,12 +2484,13 @@
       "profileId": 1,
       "context": "player",
       "seedTitleIds": [
-        105
+        110
       ],
       "candidateTitleIds": [
-        102,
-        109,
-        108
+        107,
+        101,
+        104,
+        105
       ]
     },
     {
@@ -473,12 +2498,200 @@
       "profileId": 2,
       "context": "home",
       "seedTitleIds": [
-        104
+        109,
+        101
       ],
       "candidateTitleIds": [
         107,
+        104,
         110,
-        101
+        105
+      ]
+    },
+    {
+      "id": 4,
+      "profileId": 2,
+      "context": "player",
+      "seedTitleIds": [
+        109
+      ],
+      "candidateTitleIds": [
+        107,
+        104,
+        110,
+        105
+      ]
+    },
+    {
+      "id": 5,
+      "profileId": 3,
+      "context": "home",
+      "seedTitleIds": [
+        114,
+        119
+      ],
+      "candidateTitleIds": [
+        108,
+        102,
+        111,
+        106,
+        103
+      ]
+    },
+    {
+      "id": 6,
+      "profileId": 3,
+      "context": "player",
+      "seedTitleIds": [
+        114
+      ],
+      "candidateTitleIds": [
+        108,
+        102,
+        111,
+        106
+      ]
+    },
+    {
+      "id": 7,
+      "profileId": 4,
+      "context": "home",
+      "seedTitleIds": [
+        128,
+        125
+      ],
+      "candidateTitleIds": [
+        110,
+        117,
+        106,
+        114,
+        103
+      ]
+    },
+    {
+      "id": 8,
+      "profileId": 4,
+      "context": "player",
+      "seedTitleIds": [
+        128
+      ],
+      "candidateTitleIds": [
+        110,
+        117,
+        106,
+        114
+      ]
+    }
+  ],
+  "featured": [
+    {
+      "id": 1,
+      "slot": "home-hero",
+      "profileId": 1,
+      "titleId": 109
+    },
+    {
+      "id": 2,
+      "slot": "home-hero",
+      "profileId": 2,
+      "titleId": 104
+    },
+    {
+      "id": 3,
+      "slot": "home-hero",
+      "profileId": 3,
+      "titleId": 142
+    },
+    {
+      "id": 4,
+      "slot": "home-hero",
+      "profileId": 4,
+      "titleId": 149
+    }
+  ],
+  "genres": [
+    {
+      "id": 1,
+      "name": "Action"
+    },
+    {
+      "id": 2,
+      "name": "Adventure"
+    },
+    {
+      "id": 3,
+      "name": "Crime"
+    },
+    {
+      "id": 4,
+      "name": "Drama"
+    },
+    {
+      "id": 5,
+      "name": "Mystery"
+    },
+    {
+      "id": 6,
+      "name": "Psychological"
+    },
+    {
+      "id": 7,
+      "name": "Sci-Fi"
+    },
+    {
+      "id": 8,
+      "name": "Thriller"
+    }
+  ],
+  "collections": [
+    {
+      "id": 1,
+      "key": "space-legends",
+      "title": "Space Legends",
+      "titleIds": [
+        102,
+        109,
+        111,
+        126,
+        139,
+        149
+      ]
+    },
+    {
+      "id": 2,
+      "key": "cyber-noir",
+      "title": "Cyber Noir",
+      "titleIds": [
+        101,
+        104,
+        129,
+        143,
+        145
+      ]
+    },
+    {
+      "id": 3,
+      "key": "family-sagas",
+      "title": "Family Sagas",
+      "titleIds": [
+        108,
+        121,
+        142,
+        148
+      ]
+    },
+    {
+      "id": 4,
+      "key": "crime-after-dark",
+      "title": "Crime After Dark",
+      "titleIds": [
+        111,
+        113,
+        118,
+        122,
+        132,
+        145,
+        147
       ]
     }
   ]

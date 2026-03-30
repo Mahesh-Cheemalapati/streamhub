@@ -1,9 +1,15 @@
 :root {
+  /* ── Numeric scale ────────────────────────────────────────────────────── */
   --radius-none: 0px;
-  --radius-sm: 4px;
-  --radius-md: 8px;
-  --radius-lg: 12px;
-  --radius-xl: 16px;
-  --radius-2xl: 24px;
+  --radius-sm:   4px;
+  --radius-md:   8px;
+  --radius-lg:   12px;
+  --radius-xl:   16px;
+  --radius-2xl:  24px;
   --radius-full: 9999px;
+
+  /* ── Semantic named tokens (spec) ─────────────────────────────────────── */
+  --radius-control: 10px;  /* buttons, inputs, chips   */
+  --radius-card:    14px;  /* media cards, list items  */
+  --radius-panel:   18px;  /* drawers, modals, panels  */
 }

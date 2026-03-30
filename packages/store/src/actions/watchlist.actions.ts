@@ -28,11 +28,11 @@ export async function addTitleToWatchlist(titleId: number): Promise<void> {
       addedAt: tempEntry.addedAt,
     });
     // Replace temp entry with server-confirmed entry
-    removeWatchlistItem(tempEntry.id);
+    removeWatchlistItem(profile.id, tempEntry.id);
     addWatchlistItem(confirmed);
   } catch (err) {
     // Rollback optimistic update
-    removeWatchlistItem(tempEntry.id);
+    removeWatchlistItem(profile.id, tempEntry.id);
     throw err;
   }
 }
@@ -47,7 +47,7 @@ export async function removeTitleFromWatchlist(entryId: number): Promise<void> {
   if (!entry) return;
 
   // Optimistic removal
-  removeWatchlistItem(entryId);
+  removeWatchlistItem(entry.profileId, entryId);
 
   try {
     await removeFromWatchlist(entryId);

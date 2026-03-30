@@ -1,8 +1,8 @@
 <script lang="ts">
   import {
-    $watchlist,
-    $titleCache,
-    $currentProfile,
+    $watchlist as watchlist,
+    $titleCache as titleCache,
+    $currentProfile as currentProfile,
     removeTitleFromWatchlist,
   } from '@streamhub/store';
   import WatchlistGrid from '../lib/WatchlistGrid.svelte';
@@ -14,6 +14,7 @@
     title: $titleCache.get(entry.titleId) as Title | undefined,
   }));
 
+
   async function handleRemove(entryId: number) {
     try {
       await removeTitleFromWatchlist(entryId);
@@ -23,7 +24,7 @@
   }
 
   function handleTitleClick(titleId: number) {
-    const title = $titleCache.get(titleId);
+    const title = titleCache.get().get(titleId);
     if (title) window.location.href = `/player/${title.slug}`;
   }
 </script>
@@ -39,7 +40,7 @@
 
   <WatchlistGrid
     items={enrichedItems}
-    {onRemove: handleRemove}
-    {onTitleClick: handleTitleClick}
+    onRemove={handleRemove}
+    onTitleClick={handleTitleClick}
   />
 </div>

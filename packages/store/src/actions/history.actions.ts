@@ -24,11 +24,14 @@ export async function recordWatchProgress(payload: UpdateProgressPayload): Promi
     lastWatchedAt: new Date().toISOString(),
   });
 
-  upsertWatchHistoryEntry(confirmed);
+  upsertWatchHistoryEntry(profile.id, confirmed);
 }
 
 /** Update the liked status for a watch history entry. */
 export async function setTitleLiked(entryId: number, liked: boolean): Promise<void> {
+  const profile = $currentProfile.get();
+  if (!profile) return;
+
   const confirmed = await updateWatchHistoryEntry(entryId, { liked });
-  upsertWatchHistoryEntry(confirmed);
+  upsertWatchHistoryEntry(profile.id, confirmed);
 }

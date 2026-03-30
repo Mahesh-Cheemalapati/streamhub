@@ -1,4 +1,4 @@
-import { Component, Prop, Event, EventEmitter, h } from '@stencil/core';
+import { Component, Prop, Event, EventEmitter, State, h } from '@stencil/core';
 
 @Component({
   tag: 'media-card',
@@ -17,6 +17,14 @@ export class MediaCard {
   @Prop() inWatchlist = false;
   /** 0–100, shows a progress bar when between 1 and 99 */
   @Prop() completionPercent = 0;
+  /** Personalised match score 0–100, shown as "92% Match" */
+  @Prop() matchScore?: number;
+  /** Shows a TRENDING badge in the top-left corner */
+  @Prop() isTrending = false;
+  /** Shows a NEW badge in the top-left corner */
+  @Prop() isNewRelease = false;
+
+  @State() private imgError = false;
 
   @Event() cardClick!: EventEmitter<number>;
   @Event() watchlistToggle!: EventEmitter<{ titleId: number; add: boolean }>;
@@ -30,22 +38,52 @@ export class MediaCard {
     this.watchlistToggle.emit({ titleId: this.titleId, add: !this.inWatchlist });
   };
 
+  private handleImageError = () => {
+    this.imgError = true;
+  };
+
   render() {
-    const showProgress =
-      this.completionPercent > 0 && this.completionPercent < 100;
+    const showProgress = this.completionPercent > 0 && this.completionPercent < 100;
+    const showBadges = this.isNewRelease || this.isTrending;
+    const initial = this.cardTitle?.[0]?.toUpperCase() ?? '?';
 
     return (
-      <article class="media-card" onClick={this.handleCardClick} tabIndex={0} role="button"
+      <article
+        class="media-card"
+        onClick={this.handleCardClick}
+        tabIndex={0}
+        role="button"
         onKeyDown={(e: KeyboardEvent) => { if (e.key === 'Enter') this.handleCardClick(); }}
         aria-label={`${this.cardTitle}, ${this.type}, ${this.year}`}
       >
-        <div class="media-card__thumbnail-wrapper">
-          <img
-            class="media-card__thumbnail"
-            src={this.thumbnail}
-            alt=""
-            loading="lazy"
-          />
+        <div class={`media-card__thumbnail-wrapper${this.imgError ? ' is-error' : ''}`}>
+          {this.imgError
+            ? (
+              <div class="media-card__fallback" aria-hidden="true">
+                <span class="media-card__fallback-initial">{initial}</span>
+              </div>
+            )
+            : (
+              <img
+                class="media-card__thumbnail"
+                src={this.thumbnail}
+                alt=""
+                loading="lazy"
+                onError={this.handleImageError}
+              />
+            )
+          }
+
+          {showBadges && (
+            <div class="media-card__badges">
+              {this.isNewRelease && (
+                <span class="media-card__badge media-card__badge--new">NEW</span>
+              )}
+              {this.isTrending && (
+                <span class="media-card__badge media-card__badge--trending">TRENDING</span>
+              )}
+            </div>
+          )}
 
           {showProgress && (
             <div class="media-card__progress" aria-hidden="true">
@@ -77,6 +115,11 @@ export class MediaCard {
             <span class="media-card__meta-sep">·</span>
             <span>{this.rating}</span>
           </p>
+          {this.matchScore !== undefined && (
+            <p class="media-card__match">
+              <span class="media-card__match-score">{this.matchScore}% Match</span>
+            </p>
+          )}
         </div>
       </article>
     );

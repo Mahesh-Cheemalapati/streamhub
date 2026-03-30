@@ -1,7 +1,6 @@
 /**
- * Bootstrap the shared Nano Stores on app startup.
- * Runs once (fire-and-forget). The UI responds to the isBootstrapping flag
- * to show a loading state while data is being fetched.
+ * Bootstrap shared data only (profiles, titles, rows).
+ * Profile selection is handled by ProfileSelectionPage — no auto-select here.
  */
 import { bootstrapApp } from '@streamhub/store';
 

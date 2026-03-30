@@ -1,34 +1,40 @@
 :root {
-  /* Brand */
-  --color-brand-primary: #e50914;
-  --color-brand-secondary: #b20710;
-  --color-brand-accent: #f5a623;
+  /* ── Brand / Accent ───────────────────────────────────────────────────── */
+  --color-brand-primary:    #7C5CFF;
+  --color-brand-secondary:  #9277FF;
+  --color-brand-accent:     #1EC8FF;
+  --color-accent-secondary: #1EC8FF;
+  --color-accent-tertiary:  #FF8A5B;
 
-  /* Background */
-  --color-bg-base: #141414;
-  --color-bg-surface: #1f1f1f;
-  --color-bg-elevated: #2a2a2a;
-  --color-bg-overlay: rgba(0, 0, 0, 0.75);
+  /* ── Backgrounds ──────────────────────────────────────────────────────── */
+  --color-bg-base:          #0A0F1E;
+  --color-bg-elevated:      #11182B;
+  --color-bg-surface:       #162036;
+  --color-bg-overlay:       rgba(10, 15, 30, 0.85);
 
-  /* Text */
-  --color-text-primary: #ffffff;
-  --color-text-secondary: #b3b3b3;
-  --color-text-muted: #737373;
-  --color-text-inverse: #141414;
+  /* Surface aliases (semantic) */
+  --color-surface:          #162036;
+  --color-surface-hover:    #1C2942;
 
-  /* Border */
-  --color-border-default: #333333;
-  --color-border-subtle: #2a2a2a;
-  --color-border-strong: #555555;
+  /* ── Text ─────────────────────────────────────────────────────────────── */
+  --color-text-primary:     #F5F7FB;
+  --color-text-secondary:   #C7D0E0;
+  --color-text-muted:       #8FA0BD;
+  --color-text-inverse:     #0A0F1E;
 
-  /* Feedback */
-  --color-success: #46d369;
-  --color-warning: #f5a623;
-  --color-error: #e50914;
-  --color-info: #0080ff;
+  /* ── Borders ──────────────────────────────────────────────────────────── */
+  --color-border-default:   #26324D;
+  --color-border-subtle:    #1C2942;
+  --color-border-strong:    #3A4A6B;
 
-  /* Interactive */
-  --color-interactive-hover: rgba(255, 255, 255, 0.08);
-  --color-interactive-active: rgba(255, 255, 255, 0.12);
-  --color-interactive-focus: rgba(229, 9, 20, 0.5);
+  /* ── Feedback ─────────────────────────────────────────────────────────── */
+  --color-success: #2ED47A;
+  --color-warning: #FFB84D;
+  --color-error:   #FF5D73;
+  --color-info:    #4DB7FF;
+
+  /* ── Interactive states ───────────────────────────────────────────────── */
+  --color-interactive-hover:  rgba(124, 92, 255, 0.1);
+  --color-interactive-active: rgba(124, 92, 255, 0.15);
+  --color-interactive-focus:  rgba(124, 92, 255, 0.5);
 }

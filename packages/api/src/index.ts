@@ -6,3 +6,4 @@ export * from './endpoints/watch-history.js';
 export * from './endpoints/watchlist.js';
 export * from './endpoints/preferences.js';
 export * from './endpoints/recommendation-seeds.js';
+export * from './endpoints/featured.js';

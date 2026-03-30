@@ -64,6 +64,20 @@ export namespace Components {
           * @default false
          */
         "inWatchlist": boolean;
+        /**
+          * Shows a NEW badge in the top-left corner
+          * @default false
+         */
+        "isNewRelease": boolean;
+        /**
+          * Shows a TRENDING badge in the top-left corner
+          * @default false
+         */
+        "isTrending": boolean;
+        /**
+          * Personalised match score 0–100, shown as "92% Match"
+         */
+        "matchScore"?: number;
         "rating": string;
         "thumbnail": string;
         /**
@@ -211,6 +225,20 @@ declare namespace LocalJSX {
           * @default false
          */
         "inWatchlist"?: boolean;
+        /**
+          * Shows a NEW badge in the top-left corner
+          * @default false
+         */
+        "isNewRelease"?: boolean;
+        /**
+          * Shows a TRENDING badge in the top-left corner
+          * @default false
+         */
+        "isTrending"?: boolean;
+        /**
+          * Personalised match score 0–100, shown as "92% Match"
+         */
+        "matchScore"?: number;
         "onCardClick"?: (event: MediaCardCustomEvent<number>) => void;
         "onWatchlistToggle"?: (event: MediaCardCustomEvent<{ titleId: number; add: boolean }>) => void;
         "rating": string;
@@ -260,6 +288,9 @@ declare namespace LocalJSX {
         "rating": string;
         "inWatchlist": boolean;
         "completionPercent": number;
+        "matchScore": number;
+        "isTrending": boolean;
+        "isNewRelease": boolean;
     }
     interface RowTitleAttributes {
         "label": string;

@@ -118,6 +118,9 @@ export interface MediaCardProps {
   rating: string;
   inWatchlist?: boolean;
   completionPercent?: number;
+  matchScore?: number;
+  isTrending?: boolean;
+  isNewRelease?: boolean;
   onCardClick?: (titleId: number) => void;
   onWatchlistToggle?: (data: { titleId: number; add: boolean }) => void;
   className?: string;
@@ -128,6 +131,7 @@ export const MediaCard = React.forwardRef<HTMLElement, MediaCardProps>(
     {
       titleId, cardTitle, thumbnail, type, year, rating,
       inWatchlist, completionPercent,
+      matchScore, isTrending, isNewRelease,
       onCardClick, onWatchlistToggle,
       className,
     },
@@ -161,6 +165,9 @@ export const MediaCard = React.forwardRef<HTMLElement, MediaCardProps>(
       rating,
       'in-watchlist': inWatchlist,
       'completion-percent': completionPercent,
+      'match-score': matchScore,
+      'is-trending': isTrending,
+      'is-new-release': isNewRelease,
     });
   },
 );

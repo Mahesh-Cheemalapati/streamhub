@@ -30,13 +30,26 @@ export interface Title {
   tags: string[];
   mood: ContentMood;
   pace: ContentPace;
+
   year: number;
   durationMinutes: number;
   rating: ContentRating;
+
+  /** Personalised match score 0–100, shown as "92% Match" on cards */
+  matchScore?: number;
+  /** Appears in trending rows — shows TRENDING badge */
+  isTrending?: boolean;
+  /** Released within the last ~6 months — shows NEW badge */
+  isNewRelease?: boolean;
+
   popularity: number;
   criticsScore: number;
+
+  /** Poster image path (2:3) */
   thumbnail: string;
+  /** Hero banner image path (16:9) */
   heroImage: string;
+
   synopsis: string;
   language: string;
 }
