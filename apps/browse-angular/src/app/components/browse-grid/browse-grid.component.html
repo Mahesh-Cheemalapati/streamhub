@@ -8,7 +8,13 @@
         [attr.type]="title.type"
         [attr.year]="title.year"
         [attr.rating]="title.rating"
+        [attr.match-score]="title.matchScore"
+        [attr.is-trending]="title.isTrending ?? false"
+        [attr.is-new-release]="title.isNewRelease ?? false"
         [attr.in-watchlist]="watchlistIds.has(title.id)"
+        [attr.fallback-gradient]="getFallbackGradient(title)"
+        [attr.primary-genre]="title.genres[0]"
+        [attr.mood]="title.mood"
         (cardClick)="onCardClick($event)"
         (watchlistToggle)="onWatchlistToggle($event)"
       ></media-card>

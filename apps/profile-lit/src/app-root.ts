@@ -1,6 +1,6 @@
 import { LitElement, html, css } from 'lit';
 import { customElement, state } from 'lit/decorators.js';
-import { $currentProfile, $profiles, $ui, selectProfile } from '@streamhub/store';
+import { $currentProfile, $profiles, $ui, selectProfile, isInsideShell } from '@streamhub/store';
 import type { Profile } from '@streamhub/types';
 
 const AVATAR_BG: Record<string, string> = {
@@ -171,7 +171,9 @@ export class AppRoot extends LitElement {
       `;
     }
 
-    if (!this.currentProfile) {
+    // When embedded in the shell the profile arrives via SH_INIT — skip local
+    // profile selection and show the profile page directly, even if briefly null.
+    if (!this.currentProfile && !isInsideShell()) {
       return this.renderProfileSelection();
     }
 

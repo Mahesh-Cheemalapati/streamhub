@@ -61,6 +61,10 @@ export namespace Components {
          */
         "completionPercent": number;
         /**
+          * Pre-computed CSS gradient string for the fallback background
+         */
+        "fallbackGradient"?: string;
+        /**
           * @default false
          */
         "inWatchlist": boolean;
@@ -78,6 +82,14 @@ export namespace Components {
           * Personalised match score 0–100, shown as "92% Match"
          */
         "matchScore"?: number;
+        /**
+          * Mood string used to add a tint overlay on the fallback
+         */
+        "mood"?: string;
+        /**
+          * Primary genre used to compute fallback gradient if fallbackGradient is not provided
+         */
+        "primaryGenre"?: string;
         "rating": string;
         "thumbnail": string;
         /**
@@ -222,6 +234,10 @@ declare namespace LocalJSX {
          */
         "completionPercent"?: number;
         /**
+          * Pre-computed CSS gradient string for the fallback background
+         */
+        "fallbackGradient"?: string;
+        /**
           * @default false
          */
         "inWatchlist"?: boolean;
@@ -239,8 +255,16 @@ declare namespace LocalJSX {
           * Personalised match score 0–100, shown as "92% Match"
          */
         "matchScore"?: number;
+        /**
+          * Mood string used to add a tint overlay on the fallback
+         */
+        "mood"?: string;
         "onCardClick"?: (event: MediaCardCustomEvent<number>) => void;
         "onWatchlistToggle"?: (event: MediaCardCustomEvent<{ titleId: number; add: boolean }>) => void;
+        /**
+          * Primary genre used to compute fallback gradient if fallbackGradient is not provided
+         */
+        "primaryGenre"?: string;
         "rating": string;
         "thumbnail": string;
         /**
@@ -291,6 +315,9 @@ declare namespace LocalJSX {
         "matchScore": number;
         "isTrending": boolean;
         "isNewRelease": boolean;
+        "fallbackGradient": string;
+        "primaryGenre": string;
+        "mood": string;
     }
     interface RowTitleAttributes {
         "label": string;

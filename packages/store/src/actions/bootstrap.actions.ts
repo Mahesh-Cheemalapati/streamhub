@@ -20,10 +20,22 @@ import {
   setCurrentProfile,
   setProfiles,
 } from '../current-profile.store.js';
-import { setTitles, setRows, setFeaturedTitleId } from '../content-cache.store.js';
+import { $titleCache, setTitles, setRows, setFeaturedTitleId } from '../content-cache.store.js';
 import { setWatchHistory } from '../watch-history.store.js';
 import { setWatchlist } from '../watchlist.store.js';
 import { setBootstrapping } from '../ui.store.js';
+
+/**
+ * Ensure the title + row catalogs are populated.
+ * If the cache is already warm this is a no-op, making it safe to call from
+ * any MFE on mount without triggering duplicate API requests.
+ */
+export async function ensureTitlesLoaded(): Promise<void> {
+  if ($titleCache.get().size > 0) return;
+  const [titles, rows] = await Promise.all([getTitles(), getRows()]);
+  setTitles(titles);
+  setRows(rows);
+}
 
 export interface BootstrapOptions {
   /** If set, auto-select this profile ID (standalone MFE dev mode). */

@@ -1,4 +1,4 @@
-import { Component, OnInit, OnDestroy, CUSTOM_ELEMENTS_SCHEMA } from '@angular/core';
+import { Component, OnInit, OnDestroy, ChangeDetectorRef, CUSTOM_ELEMENTS_SCHEMA } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import type { Title } from '@streamhub/types';
@@ -7,9 +7,10 @@ import { GenreFilterComponent } from '../../components/genre-filter/genre-filter
 import { BrowseGridComponent } from '../../components/browse-grid/browse-grid.component';
 import {
   $watchlistTitleIds,
-  addTitleToWatchlist,
-  removeTitleFromWatchlist,
-  getWatchlistEntry,
+  toggleWatchlist,
+  notifyShellNav,
+  notifyShellWatchlistChanged,
+  isInsideShell,
 } from '@streamhub/store';
 import type { Unsubscribe } from 'nanostores';
 
@@ -31,28 +32,43 @@ export class BrowsePageComponent implements OnInit, OnDestroy {
   isLoading = true;
   watchlistIds: Set<number> = new Set();
 
-  private unsubscribeWatchlist?: Unsubscribe;
+  private unsubs: Unsubscribe[] = [];
 
-  constructor(private browseApi: BrowseApiService) {}
+  constructor(
+    private browseApi: BrowseApiService,
+    private cdr: ChangeDetectorRef,
+  ) {}
 
-  async ngOnInit(): Promise<void> {
+  ngOnInit(): void {
     this.isLoading = true;
-    try {
-      this.allTitles = await this.browseApi.getAllTitles();
-      this.genres = this.browseApi.getGenres(this.allTitles);
-      this.applyFilters();
 
-      // React to watchlist store changes
-      this.unsubscribeWatchlist = $watchlistTitleIds.subscribe(ids => {
+    // Pre-fill search query from URL param (forwarded by FrameHost)
+    const params = new URLSearchParams(window.location.search);
+    const q = params.get('q');
+    if (q) this.searchQuery = q;
+
+    // Subscribe to title cache — updates whenever bootstrapApp / ensureTitlesLoaded runs
+    this.unsubs.push(
+      this.browseApi.subscribeTitles(titles => {
+        this.allTitles = titles;
+        this.genres = this.browseApi.getGenres(titles);
+        this.applyFilters();
+        if (titles.length > 0) this.isLoading = false;
+        this.cdr.markForCheck();
+      }),
+    );
+
+    // Subscribe to watchlist changes
+    this.unsubs.push(
+      $watchlistTitleIds.subscribe(ids => {
         this.watchlistIds = new Set(ids);
-      });
-    } finally {
-      this.isLoading = false;
-    }
+        this.cdr.markForCheck();
+      }),
+    );
   }
 
   ngOnDestroy(): void {
-    this.unsubscribeWatchlist?.();
+    this.unsubs.forEach(u => u());
   }
 
   onGenreChange(genre: string): void {
@@ -78,21 +94,25 @@ export class BrowsePageComponent implements OnInit, OnDestroy {
     this.filteredTitles = result;
   }
 
-  async onTitleClick(titleId: number): Promise<void> {
+  onTitleClick(titleId: number): void {
     const title = this.allTitles.find(t => t.id === titleId);
-    if (title) window.location.href = `/player/${title.slug}`;
+    if (!title) return;
+    const path = `/player/${title.slug}`;
+    if (isInsideShell()) {
+      // Let the shell handle navigation via React Router
+      notifyShellNav(path);
+    } else {
+      window.location.href = path;
+    }
   }
 
   async onWatchlistToggle(event: { titleId: number; add: boolean }): Promise<void> {
     try {
-      if (event.add) {
-        await addTitleToWatchlist(event.titleId);
-      } else {
-        const entry = getWatchlistEntry(event.titleId);
-        if (entry) await removeTitleFromWatchlist(entry.id);
-      }
+      await toggleWatchlist(event.titleId);
+      // Inform the shell so its header / home page can update watchlist state
+      notifyShellWatchlistChanged();
     } catch (err) {
-      console.error('[BrowsePage] Watchlist update failed:', err);
+      console.error('[BrowsePage] Watchlist toggle failed:', err);
     }
   }
 }

@@ -1,5 +1,6 @@
+import type React from 'react';
 import type { Title } from '@streamhub/types';
-import { AppButton, AppBadge } from '@streamhub/ui-react';
+import { AppButton, AppBadge, getTitleFallbackGradient } from '@streamhub/ui-react';
 
 interface HeroBannerProps {
   title: Title;
@@ -14,15 +15,16 @@ export default function HeroBanner({
   onPlay,
   onWatchlistToggle,
 }: HeroBannerProps) {
+  const backdropStyle: React.CSSProperties = title.heroImage
+    ? { backgroundImage: `url(${title.heroImage})`, pointerEvents: 'none' }
+    : { background: getTitleFallbackGradient(title.genres, title.mood), pointerEvents: 'none' };
+
   return (
     <section className="hero-banner" aria-label={`Featured: ${title.title}`}>
       {/* pointer-events: none so the overlays never block button clicks */}
       <div
         className="hero-banner__backdrop"
-        style={{
-          backgroundImage: `url(${title.heroImage})`,
-          pointerEvents: 'none',
-        }}
+        style={backdropStyle}
         aria-hidden="true"
       />
       <div

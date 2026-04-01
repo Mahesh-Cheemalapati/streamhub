@@ -1,5 +1,26 @@
 import { Component, Prop, Event, EventEmitter, State, h } from '@stencil/core';
 
+const GENRE_GRADIENTS: Record<string, string> = {
+  'Sci-Fi': 'linear-gradient(135deg, #1a1f4b, #3b82f6)',
+  'Thriller': 'linear-gradient(135deg, #1f2937, #7f1d1d)',
+  'Mystery': 'linear-gradient(135deg, #0f172a, #334155)',
+  'Action': 'linear-gradient(135deg, #7c2d12, #f97316)',
+  'Drama': 'linear-gradient(135deg, #0f766e, #1e293b)',
+  'Psychological': 'linear-gradient(135deg, #312e81, #111827)',
+  'Adventure': 'linear-gradient(135deg, #065f46, #0ea5e9)',
+  'Crime': 'linear-gradient(135deg, #111827, #1f2937)',
+};
+
+const MOOD_OVERLAYS: Record<string, string> = {
+  'intense': 'rgba(255,0,0,0.1)',
+  'tense': 'rgba(255,0,0,0.05)',
+  'emotional': 'rgba(255,255,255,0.05)',
+  'eerie': 'rgba(139,92,246,0.08)',
+  'uplifting': 'rgba(34,197,94,0.08)',
+};
+
+const DEFAULT_GRADIENT = 'linear-gradient(135deg, #1a1f2e, #16213e)';
+
 @Component({
   tag: 'media-card',
   styleUrl: 'media-card.css',
@@ -23,6 +44,12 @@ export class MediaCard {
   @Prop() isTrending = false;
   /** Shows a NEW badge in the top-left corner */
   @Prop() isNewRelease = false;
+  /** Pre-computed CSS gradient string for the fallback background */
+  @Prop() fallbackGradient?: string;
+  /** Primary genre used to compute fallback gradient if fallbackGradient is not provided */
+  @Prop() primaryGenre?: string;
+  /** Mood string used to add a tint overlay on the fallback */
+  @Prop() mood?: string;
 
   @State() private imgError = false;
 
@@ -42,10 +69,21 @@ export class MediaCard {
     this.imgError = true;
   };
 
+  private computeFallbackGradient(): string {
+    if (this.fallbackGradient) return this.fallbackGradient;
+    const base = (this.primaryGenre && GENRE_GRADIENTS[this.primaryGenre]) ?? DEFAULT_GRADIENT;
+    const overlay = this.mood ? MOOD_OVERLAYS[this.mood] : undefined;
+    return overlay
+      ? `linear-gradient(${overlay}, ${overlay}), ${base}`
+      : base;
+  }
+
   render() {
     const showProgress = this.completionPercent > 0 && this.completionPercent < 100;
     const showBadges = this.isNewRelease || this.isTrending;
     const initial = this.cardTitle?.[0]?.toUpperCase() ?? '?';
+    const showFallback = this.imgError || !this.thumbnail;
+    const fallbackBg = this.computeFallbackGradient();
 
     return (
       <article
@@ -56,10 +94,10 @@ export class MediaCard {
         onKeyDown={(e: KeyboardEvent) => { if (e.key === 'Enter') this.handleCardClick(); }}
         aria-label={`${this.cardTitle}, ${this.type}, ${this.year}`}
       >
-        <div class={`media-card__thumbnail-wrapper${this.imgError ? ' is-error' : ''}`}>
-          {this.imgError
+        <div class={`media-card__thumbnail-wrapper${showFallback ? ' is-fallback' : ''}`}>
+          {showFallback
             ? (
-              <div class="media-card__fallback" aria-hidden="true">
+              <div class="media-card__fallback" style={{ background: fallbackBg }} aria-hidden="true">
                 <span class="media-card__fallback-initial">{initial}</span>
               </div>
             )

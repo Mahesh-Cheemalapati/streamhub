@@ -65,6 +65,8 @@ export default function ContentRow({
                   isTrending={title.isTrending ?? false}
                   isNewRelease={title.isNewRelease ?? false}
                   inWatchlist={watchlistIds.has(title.id)}
+                  genres={title.genres}
+                  mood={title.mood}
                   onCardClick={onTitleClick}
                   onWatchlistToggle={handleWatchlistToggle}
                 />

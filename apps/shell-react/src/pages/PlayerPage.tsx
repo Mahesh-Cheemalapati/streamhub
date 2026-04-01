@@ -1,6 +1,7 @@
 import { useCallback } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { useStore } from '@nanostores/react';
+import { getTitleFallbackGradient } from '@streamhub/ui-react';
 import {
   $titleCache,
   $rowCache,
@@ -84,10 +85,11 @@ export default function PlayerPage() {
       >
         <div
           className="player-section__backdrop"
-          style={{
-            backgroundImage: `url(${title.heroImage ?? title.thumbnail})`,
-            pointerEvents: 'none',
-          }}
+          style={
+            (title.heroImage ?? title.thumbnail)
+              ? { backgroundImage: `url(${title.heroImage ?? title.thumbnail})`, pointerEvents: 'none' }
+              : { background: getTitleFallbackGradient(title.genres, title.mood), pointerEvents: 'none' }
+          }
           aria-hidden="true"
         />
         <button
@@ -149,6 +151,8 @@ export default function PlayerPage() {
                   isTrending={t.isTrending ?? false}
                   isNewRelease={t.isNewRelease ?? false}
                   inWatchlist={watchlistIds.has(t.id)}
+                  genres={t.genres}
+                  mood={t.mood}
                   onCardClick={handleTitleClick}
                   onWatchlistToggle={handleWatchlistToggle}
                 />

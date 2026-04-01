@@ -38,6 +38,34 @@ export async function addTitleToWatchlist(titleId: number): Promise<void> {
 }
 
 /**
+ * Convenience: add if not present, remove if present.
+ * Reads current state from the active profile's watchlist.
+ */
+export async function toggleWatchlist(titleId: number): Promise<void> {
+  const inList = $watchlist.get().some(e => e.titleId === titleId);
+  if (inList) {
+    const entry = $watchlist.get().find(e => e.titleId === titleId);
+    if (entry) await removeTitleFromWatchlist(entry.id);
+  } else {
+    await addTitleToWatchlist(titleId);
+  }
+}
+
+/**
+ * Re-fetch the active profile's watchlist from the API and sync the store.
+ * Call this after an MFE reports that it changed the watchlist so the shell's
+ * store stays in sync.
+ */
+export async function refreshWatchlist(): Promise<void> {
+  const profile = $currentProfile.get();
+  if (!profile) return;
+  const { getWatchlist } = await import('@streamhub/api');
+  const { setWatchlist } = await import('../watchlist.store.js');
+  const entries = await getWatchlist(profile.id);
+  setWatchlist(profile.id, entries);
+}
+
+/**
  * Remove an entry from the watchlist by its entry ID.
  * Uses optimistic update — rolls back on API failure.
  */

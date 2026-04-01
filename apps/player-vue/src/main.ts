@@ -15,8 +15,14 @@ const router = createRouter({
   ],
 });
 
-// Bootstrap shared store for standalone mode
-bootstrapApp().catch(console.error);
+// Bootstrap shared store for standalone mode (auto-select profile 1).
+// When running inside the shell, SH_INIT overrides this profile choice.
+bootstrapApp({ autoSelectProfileId: 1 }).catch(console.error);
+
+// Wire postMessage bridge so the shell can push profile context and receive
+// navigation events.
+import { initMfeBridge } from '@streamhub/store';
+initMfeBridge();
 
 const app = createApp(App);
 app.use(router);
