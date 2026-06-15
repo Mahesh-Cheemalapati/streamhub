@@ -227,6 +227,84 @@ VITE_API_URL=http://localhost:4000
 
 ---
 
+## Testing
+
+StreamHub uses **Vitest** for unit and component tests and **Playwright** for end-to-end tests.
+
+### Unit & Component Tests (Vitest)
+
+Run all unit tests once:
+
+```bash
+pnpm test:unit
+```
+
+Watch mode (re-runs on file change):
+
+```bash
+pnpm test:watch
+```
+
+Coverage report (outputs to `coverage/`):
+
+```bash
+pnpm test:coverage
+```
+
+#### What Vitest covers
+
+| Package | Test scope |
+|---|---|
+| `@streamhub/store` | Atoms, selectors, and async actions (watchlist, bootstrap, profile selection). Optimistic updates and rollback paths are covered. |
+| `@streamhub/recommender` | All 7 scoring modules (genre, mood, pace, completion, popularity, recency, penalty) and the rank-results utility. Pipeline integration for `getHomeRecommendations`. |
+| `@streamhub/api` | Typed fetch wrappers for titles, watchlist, and watchHistory endpoints. Fetch is stubbed with `vi.stubGlobal`. |
+| `apps/shell-react` | `HeroBanner` and `ContentRow` React components via `@testing-library/react`. The `useHomeRows` hook. Stencil web components are stubbed to an empty module so jsdom doesn't crash. |
+
+Test files live next to the source they test (`src/**/*.test.ts` / `src/**/*.test.tsx`). Vitest globals (`describe`, `it`, `expect`, `beforeEach`, `vi`) are available everywhere without explicit imports — configured via `globals: true` in each package's `vitest.config.ts`.
+
+### End-to-End Tests (Playwright)
+
+Run against a live dev server (Playwright starts the servers automatically):
+
+```bash
+pnpm test:e2e
+```
+
+Interactive UI mode:
+
+```bash
+pnpm test:e2e:ui
+```
+
+Headed (visible browser):
+
+```bash
+pnpm test:e2e:headed
+```
+
+#### Setup required for E2E
+
+The Playwright config (`playwright.config.ts`) spins up both servers automatically using `webServer`:
+
+1. Mock API on **port 4000** — `pnpm --filter @streamhub/mocks mock`
+2. Shell app on **port 3000** — `pnpm --filter shell-react dev`
+
+If the servers are already running (`reuseExistingServer: true`) Playwright will use them as-is.
+
+#### What Playwright covers
+
+| Spec file | User journey |
+|---|---|
+| `profile-selection.spec.ts` | Root route shows profile tiles; selecting a tile navigates to `/home` |
+| `home-rows.spec.ts` | Hero banner, content rows, and media cards render after profile selection |
+| `browse-catalog.spec.ts` | `/browse` loads media cards with fallback gradients |
+| `search-flow.spec.ts` | Search input filters cards; empty state for no-match query; clearing restores all |
+| `watchlist-flow.spec.ts` | Add from hero → appears in `/watchlist`; remove updates count |
+| `player-flow.spec.ts` | Play button navigates to `/player/:slug`; player page renders title info |
+| `profile-switching.spec.ts` | Profile-specific hero content, recommendations, and watchlist isolation |
+
+---
+
 ## Tech Stack Summary
 
 | Layer | Technology |

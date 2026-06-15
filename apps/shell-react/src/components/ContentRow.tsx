@@ -43,7 +43,7 @@ export default function ContentRow({
   };
 
   return (
-    <section className="content-row" aria-label={rowTitle}>
+    <section className="content-row" data-testid="content-row" aria-label={rowTitle}>
       <RowTitle label={rowTitle} showAll />
       <div className="content-row__scroll" role="list">
         {isLoading

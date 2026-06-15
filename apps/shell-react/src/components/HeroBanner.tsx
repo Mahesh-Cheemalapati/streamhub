@@ -20,7 +20,7 @@ export default function HeroBanner({
     : { background: getTitleFallbackGradient(title.genres, title.mood), pointerEvents: 'none' };
 
   return (
-    <section className="hero-banner" aria-label={`Featured: ${title.title}`}>
+    <section className="hero-banner" data-testid="hero-banner" aria-label={`Featured: ${title.title}`}>
       {/* pointer-events: none so the overlays never block button clicks */}
       <div
         className="hero-banner__backdrop"
